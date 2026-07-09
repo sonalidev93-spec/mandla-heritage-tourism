@@ -19,8 +19,11 @@ function jsonResponse(body, status = 200) {
 // plays don't silently clobber each other's increment.
 async function incrementCount(store, key) {
   for (let attempt = 0; attempt < 5; attempt++) {
-    const { data, etag } = await store.getWithMetadata(key, { type: "json" });
-    const current = typeof data === "number" ? data : 0;
+    // getWithMetadata() returns null outright (not {data: null, ...}) when the key
+    // doesn't exist yet — every station starts out this way, so this must be handled.
+    const result = await store.getWithMetadata(key, { type: "json" });
+    const current = result && typeof result.data === "number" ? result.data : 0;
+    const etag = result ? result.etag : null;
     const next = current + 1;
 
     const writeOpts = etag ? { onlyIfMatch: etag } : { onlyIfNew: true };

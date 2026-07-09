@@ -1,0 +1,8 @@
+{
+  "name": "mandla-heritage-audio-guide",
+  "private": true,
+  "description": "Mandla Heritage & Eco-Tourism audio guide — District Administration, Mandla",
+  "dependencies": {
+    "@netlify/blobs": "^10.7.9"
+  }
+}

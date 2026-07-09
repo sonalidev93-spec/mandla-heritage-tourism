@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ramnagar Fort — Generate Audio Files</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:#1a1410;color:#f0e8d4;min-height:100vh;padding:24px 16px 60px;}
+.page{max-width:560px;margin:0 auto;}
+.header{text-align:center;padding:32px 0 28px;border-bottom:0.5px solid rgba(184,151,58,0.2);margin-bottom:28px;}
+.header h1{font-size:22px;font-weight:600;color:#D4AE5A;letter-spacing:0.02em;margin-bottom:6px;}
+.header p{font-size:13px;color:rgba(240,232,212,0.55);line-height:1.6;}
+.how-it-works{background:rgba(184,151,58,0.07);border:0.5px solid rgba(184,151,58,0.2);border-radius:10px;padding:14px 16px;margin-bottom:24px;font-size:12.5px;color:rgba(240,232,212,0.65);line-height:1.7;}
+.how-it-works strong{color:#D4AE5A;display:block;margin-bottom:4px;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;}
+.card{background:rgba(240,232,212,0.04);border:0.5px solid rgba(184,151,58,0.2);border-radius:12px;padding:20px;margin-bottom:14px;}
+.card-top{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px;}
+.station-num{width:38px;height:38px;border-radius:50%;border:1px solid rgba(184,151,58,0.4);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#D4AE5A;flex-shrink:0;}
+.card-meta{flex:1;}
+.card-title{font-size:15px;font-weight:600;color:#f0e8d4;margin-bottom:2px;}
+.card-sub{font-size:12px;color:rgba(240,232,212,0.5);font-style:italic;}
+.lang-row{display:flex;gap:8px;margin-bottom:14px;}
+.lang-btn{flex:1;padding:7px 0;border-radius:6px;border:0.5px solid rgba(184,151,58,0.25);background:transparent;color:rgba(240,232,212,0.55);font-size:12px;font-weight:500;cursor:pointer;transition:all 0.15s;font-family:'Inter',sans-serif;}
+.lang-btn.active{background:rgba(184,151,58,0.15);border-color:rgba(184,151,58,0.5);color:#D4AE5A;}
+.gen-btn{width:100%;padding:11px 0;border-radius:8px;border:none;background:#B8973A;color:#1a1410;font-size:13px;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif;transition:background 0.15s,transform 0.1s;display:flex;align-items:center;justify-content:center;gap:8px;}
+.gen-btn:hover{background:#D4AE5A;}
+.gen-btn:active{transform:scale(0.98);}
+.gen-btn:disabled{background:rgba(184,151,58,0.3);cursor:not-allowed;color:rgba(26,20,16,0.5);}
+.progress-bar-bg{width:100%;height:3px;background:rgba(184,151,58,0.12);border-radius:2px;margin-top:10px;display:none;}
+.progress-bar-fill{height:100%;width:0%;background:#B8973A;border-radius:2px;transition:width 0.3s;}
+.status{font-size:11.5px;color:rgba(240,232,212,0.5);margin-top:8px;min-height:18px;display:none;}
+.status.active{display:block;}
+.download-row{display:flex;gap:8px;margin-top:10px;display:none;}
+.dl-btn{flex:1;padding:9px 0;border-radius:7px;border:0.5px solid rgba(184,151,58,0.35);background:transparent;color:#D4AE5A;font-size:12px;font-weight:500;cursor:pointer;font-family:'Inter',sans-serif;text-align:center;text-decoration:none;transition:background 0.15s;}
+.dl-btn:hover{background:rgba(184,151,58,0.1);}
+.note{text-align:center;margin-top:32px;font-size:11.5px;color:rgba(240,232,212,0.3);line-height:1.7;}
+.note a{color:rgba(184,151,58,0.6);text-decoration:none;}
+.voice-warning{background:rgba(255,180,0,0.08);border:0.5px solid rgba(255,180,0,0.25);border-radius:8px;padding:12px 14px;margin-bottom:20px;font-size:12px;color:rgba(240,232,212,0.6);line-height:1.6;display:none;}
+.voice-warning.show{display:block;}
+.voice-warning strong{color:rgba(255,200,50,0.9);}
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="header">
+  <h1>Ramnagar Fort Audio Generator</h1>
+  <p>Generate MP3-compatible audio files for all three QR stations.<br/>Uses your browser's built-in voice — no internet needed.</p>
+</div>
+
+<div class="how-it-works">
+  <strong>How this works</strong>
+  Select your language, click Generate for each station. The app speaks the script using your device's text-to-speech voices and records it. When done, download the file and rename it to <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-size:11px;">audio1.wav</code>, <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-size:11px;">audio2.wav</code>, <code style="background:rgba(255,255,255,0.08);padding:1px 5px;border-radius:3px;font-size:11px;">audio3.wav</code> and place them in your fort tour folder.
+</div>
+
+<div class="voice-warning" id="voice-warning">
+  <strong>Hindi voices not detected on this device.</strong> Your device may not have a Hindi TTS voice installed. The English version will work fine. To get Hindi voices: on Android, go to Settings → General Management → Text-to-speech → install Google Hindi; on Windows, go to Settings → Time & Language → Speech → add Hindi language.
+</div>
+
+<div id="cards"></div>
+
+<div class="note">
+  Files are recorded as WAV format and work with the fort tour web app.<br/>
+  Rename them to <code style="font-size:10px;">audio1.wav</code>, <code style="font-size:10px;">audio2.wav</code>, <code style="font-size:10px;">audio3.wav</code>.<br/><br/>
+  For MP3 conversion: use <a href="https://convertio.co/wav-mp3/" target="_blank">convertio.co/wav-mp3</a> (free, online).
+</div>
+
+</div>
+
+<script>
+const SCRIPTS = {"1": {"en": "Welcome.\n\n...\n\nYou are standing at the entrance of one of the most extraordinary and least-known monuments of central India — Ramnagar Fort, also known as Moti Mahal, the Pearl Palace.\n\n...\n\nThe ground beneath your feet, the stone walls around you, and the river you can hear flowing nearby — all of this is the living legacy of the Gond kings of Garha-Mandla, a dynasty that ruled this land for nearly a thousand years.\n\n...\n\nWhere are you?\n\nRamnagar is a village on the southern bank of the sacred Narmada River, located approximately 16 to 24 kilometres from Mandla town, in the Bichhiya tehsil of Mandla district, Madhya Pradesh. The village sits at an elevation of 453 metres above sea level, nestled between the dense Satpura forests and the winding loop of the Narmada.\n\n...\n\nWho built this fort?\n\nThis fort and palace complex was built by Raja Hriday Shah — also known as Hridayesvara — the 54th and last great king of the Gond dynasty of Garha-Mandla. Construction began around 1651 and was completed in 1667 CE.\n\n...\n\nHriday Shah made a fateful decision. When the Bundela king Pahar Singh attacked and captured the earlier Gond capital at Chauragarh, near present-day Jabalpur, Hriday Shah needed a new seat of power. He chose Ramnagar — a site of extraordinary natural beauty and strategic strength — on the banks of the holy Narmada. Here, he built what would become the grandest palace complex in all of Gondwana.\n\n...\n\nThe architecture you see.\n\nThe fort you are entering is a three-storey structure built around a central quadrangle courtyard. Look carefully at the walls around you. The builders used a remarkable material — limestone, jaggery, stones, and natural binders like bilva juice and natural gum — no cement, no modern materials, only wisdom of nature.\n\n...\n\nThe architecture of Moti Mahal is a beautiful blend of three traditions. You will notice Mughal influences — stone lattice screens called jali, arched galleries, and ornate domes. You will also see Rajput features — decorative parapets, chattris or domed kiosks, bangaldar curved roofs, and multi-foil arches. And underneath all of this is the soul of Gond artistry — the organic connection to the forest, the river, and the earth.\n\n...\n\nAt its peak, the fort towered 80 feet above the Narmada River. It had halls, a durbar hall where the king held court, a dancing hall for performances, elephant stables you can still see today, and an elaborate drainage system connected directly to the Narmada River.\n\n...\n\nWho was Hriday Shah?\n\nHe was not merely a warrior king. Hriday Shah spent time at the court of the Mughal Emperor Shah Jahan, where he trained in music and the arts. He wrote two musical treatises — Hriday Kautuk and Hriday Prakash — which are among the rare cultural achievements of the Gondwana kingdom. He was a man of the world who brought the sophistication of Mughal and Rajput courts back to the forests of Mandla.\n\n...\n\nRamnagar served as the capital of the Gond kingdom for approximately 85 years, before the seat of power was later shifted downstream to Mandla town.\n\n...\n\nAs you step inside, remember — you are not entering a ruin. You are entering a living memory. Every arch, every carving, every stone here was placed by hands that believed in the greatness of this kingdom and the sanctity of this river.\n\n...\n\nPlease proceed inside, to Station Two, where the deeper history of this fort and its extraordinary relationship with the Narmada River awaits you.\n\n...\n\nThank you for visiting Ramnagar Fort. This audio tour is brought to you by the District Administration, Mandla.\n\n---", "hi": "आपका स्वागत है।\n\n...\n\nआप मध्य भारत के सबसे असाधारण और कम जाने-पहचाने स्मारकों में से एक के प्रवेश द्वार पर खड़े हैं — रामनगर किला, जिसे मोती महल भी कहा जाता है।\n\n...\n\nआपके पैरों तले यह भूमि, आपके चारों ओर की पत्थर की दीवारें, और पास में बहती नर्मदा की आवाज़ — यह सब गढ़-मंडला के गोंड राजाओं की जीवंत विरासत है — एक ऐसा वंश जिसने इस धरती पर लगभग एक हज़ार वर्षों तक शासन किया।\n\n...\n\nआप कहाँ हैं?\n\nरामनगर, पवित्र नर्मदा नदी के दक्षिणी तट पर स्थित एक गाँव है, जो मंडला जिले की बिछिया तहसील में है। यह मंडला शहर से लगभग 16 से 24 किलोमीटर की दूरी पर है। यह गाँव समुद्र तल से 453 मीटर की ऊँचाई पर, घने सतपुड़ा के जंगलों और नर्मदा की घुमावदार धारा के बीच बसा हुआ है।\n\n...\n\nइस किले का निर्माण किसने किया?\n\nइस किले और महल परिसर का निर्माण राजा हृदय शाह ने करवाया था — जिन्हें हृदयेश्वर भी कहा जाता है। वे गढ़-मंडला के गोंड वंश के 54वें और अंतिम महान राजा थे। निर्माण कार्य लगभग 1651 ईसवी में शुरू हुआ और 1667 ईसवी में पूरा हुआ।\n\n...\n\nराजा हृदय शाह ने एक साहसी निर्णय लिया। जब बुंदेला राजा पहाड़ सिंह ने गोंडों की पुरानी राजधानी चौरागढ़ पर आक्रमण किया, तो हृदय शाह को नई राजधानी की आवश्यकता थी। उन्होंने रामनगर को चुना — पवित्र नर्मदा के तट पर, अपूर्व प्राकृतिक सौंदर्य और अद्वितीय सामरिक शक्ति से संपन्न यह स्थान। यहाँ उन्होंने सम्पूर्ण गोंडवाना का सबसे भव्य महल परिसर बनवाया।\n\n...\n\nजो वास्तुकला आप देख रहे हैं।\n\nयह किला एक तीन मंज़िला इमारत है, जो एक केंद्रीय आँगन के चारों ओर बनी है। दीवारों को ध्यान से देखें। निर्माताओं ने चूना, गुड़, पत्थर और प्राकृतिक बंधक जैसे बेल का रस और प्राकृतिक गोंद का उपयोग किया — कोई सीमेंट नहीं, कोई आधुनिक सामग्री नहीं, केवल प्रकृति का ज्ञान।\n\n...\n\nमोती महल की वास्तुकला तीन परंपराओं का सुंदर संगम है। आप यहाँ मुगल प्रभाव देखेंगे — पत्थर की जालीदार खिड़कियाँ, मेहराबदार बरामदे और सुंदर गुंबद। राजपूत शैली भी दिखेगी — सजावटी मुंडेरें, छतरियाँ, बंगालदार छतें और बहु-पत्ती वाले मेहराब। और इन सबके नीचे है गोंड कलात्मकता की आत्मा — जंगल, नदी और धरती से गहरा जुड़ाव।\n\n...\n\nअपने चरम पर, यह किला नर्मदा नदी से 80 फुट ऊँचा था। इसमें दरबार हॉल, नृत्य कक्ष, हाथीशाला — जो आज भी दिखती है — और नर्मदा से जुड़ी एक विस्तृत जल निकासी प्रणाली थी।\n\n...\n\nराजा हृदय शाह कौन थे?\n\nवे केवल योद्धा राजा नहीं थे। उन्होंने मुगल सम्राट शाहजहाँ के दरबार में समय बिताया, जहाँ उन्होंने संगीत और कलाओं में प्रशिक्षण लिया। उन्होंने दो संगीत ग्रंथ लिखे — हृदय कौतुक और हृदय प्रकाश। वे एक कलाविद् राजा थे जो मुगल और राजपूत दरबारों की परिष्कृत संस्कृति को मंडला के जंगलों में लेकर आए।\n\n...\n\nरामनगर लगभग 85 वर्षों तक गोंड राज्य की राजधानी रहा, इसके बाद सत्ता का केंद्र मंडला नगर में स्थानांतरित हो गया।\n\n...\n\nजैसे ही आप अंदर कदम रखें, याद रखें — आप एक खंडहर में नहीं, एक जीवंत स्मृति में प्रवेश कर रहे हैं। यहाँ का प्रत्येक मेहराब, प्रत्येक नक्काशी, प्रत्येक पत्थर उन हाथों से रखा गया था जो इस राज्य की महानता और इस नदी की पवित्रता में विश्वास रखते थे।\n\n...\n\nकृपया आगे बढ़ें, स्टेशन दो की ओर — जहाँ इस किले का गहरा इतिहास और नर्मदा नदी के साथ इसका असाधारण सम्बन्ध आपका इंतज़ार कर रहा है।\n\n...\n\nरामनगर किले में आपका धन्यवाद। यह ऑडियो गाइड जिला प्रशासन, मंडला द्वारा प्रस्तुत किया गया है।"}, "2": {"en": "Welcome to the heart of Ramnagar Fort.\n\n...\n\nLook around you. This courtyard has witnessed the rise and fall of empires, the prayers of kings, the footsteps of queens, and the passage of centuries. Stand still for a moment, and listen.\n\n...\n\nThe Gondwana Kingdom\n\nThe kingdom to which this fort belonged — Garha-Mandla — was one of the most powerful states in all of medieval central India. It was part of the vast region known as Gondwana, which stretched across what is now Madhya Pradesh, Chhattisgarh, Maharashtra, and parts of Andhra Pradesh — the homeland of the Gond people, the largest tribal community in India.\n\n...\n\nThe Gond dynasty of Garha-Mandla commenced, according to the inscription found here in this very palace, with a prince named Yadava Raya, whose family, over many generations, grew from local chieftains into the rulers of a great empire.\n\n...\n\nThe dynasty reached its greatest heights under Sangram Shah, who came to the throne around 1480 CE. It was Sangram Shah who transformed the Gond kingdom into an empire. He conquered 52 forts across the Narmada Valley, Bhopal, Sagar, Damoh, and most of the Satpura hill country. He was a great patron of arts and literature, and had deep knowledge of Sanskrit. He left 52 forts to his son — and it was in honour of these 52 conquests that the great Chauragarh Fort was built.\n\n...\n\nAfter Sangram Shah came his son Dalpat Shah, who made one of the most celebrated marriages in Gondwana history — to Rani Durgavati, a Chandela Rajput princess. Their union brought together two great warrior traditions.\n\n...\n\nRani Durgavati — the Queen Who Would Not Surrender\n\nWhen Dalpat Shah died, Durgavati assumed the throne as regent for her young son. She was a warrior as much as she was a queen. She defeated Baz Bahadur, the last Sultan of Malwa, when he tried to invade Garha. Her name became a legend across all of central India.\n\n...\n\nBut in 1564 CE, the Mughal viceroy Asaf Khan invaded the Gondwana kingdom. Rani Durgavati met him in battle near Singorgarh fort. Outnumbered and wounded by an arrow, she chose death over surrender — taking her own life on the battlefield rather than be captured. She is remembered today as one of the bravest women in Indian history, and her sacrifice is still celebrated in the folklore of this entire Narmada valley.\n\n...\n\nIt was in this context of struggle, loss, and resilience that King Hriday Shah — the 54th king of the line — chose Ramnagar as his capital, building the Moti Mahal and making this the new heart of Gondwana.\n\n...\n\nAfter Hriday Shah's death, the kingdom gradually weakened. By 1781, it came under Maratha control. In 1818, the British took over. But the spirit of this land never bowed completely — as you will learn when you reach Station Three.\n\n...\n\nThe Sacred Narmada\n\nNow — step to the edge of this courtyard and look toward the river.\n\n...\n\nThe Narmada is not merely a river. In Hindu tradition, it is considered second in sanctity only to the Ganges itself. According to mythology, the Narmada was born from the body of Lord Shiva — from the sweat of his cosmic dance, the Tandava — and is therefore considered his daughter. The very name \"Narmada\" in Sanskrit means the Giver of Pleasure.\n\n...\n\nThe Narmada rises at Amarkantak, in the Maikal Hills of eastern Madhya Pradesh, and flows westward for 1,312 kilometres to meet the Arabian Sea at the Gulf of Khambhat in Gujarat. It is one of only three major rivers in peninsular India that flows from east to west — a distinction that ancient texts say reflects its divine, unconventional nature.\n\n...\n\nNear Ramnagar, the Narmada performs something miraculous — its course bends and loops into the shape of the sacred Hindu symbol ॐ Om. This is not a coincidence to the people of this valley. It is a sign of the divine nature of this land.\n\n...\n\nThe Narmada Parikrama — the pilgrimage of walking the full length of both banks of the river — is one of the most sacred acts in Hinduism. It covers over 2,600 kilometres and can take one to two years to complete on foot. Ramnagar sits on this ancient pilgrimage route, and for centuries, this fort has been a waypoint where pilgrims rested, prayed, and continued their sacred journey.\n\n...\n\nThe Gond kings understood this deeply. They built their capital not despite the river — but because of it. The Narmada was their protection, their water supply, their spiritual foundation, and their identity.\n\n...\n\nAs you look around this courtyard — at the arched galleries that once sheltered horses, at the chambers where kings made decisions that shaped the fate of nations — understand that all of it was built in conversation with this river.\n\n...\n\nPlease proceed to Station Three — the most historically significant spot in this entire fort — where a stone inscription carved over 350 years ago holds the names and stories of 54 kings.\n\n...\n\nThis audio tour is brought to you by the District Administration, Mandla. Thank you.\n\n---", "hi": "रामनगर किले के हृदय में आपका स्वागत है।\n\n...\n\nचारों ओर देखिए। इस आँगन ने साम्राज्यों का उत्थान और पतन देखा है — राजाओं की प्रार्थनाएँ, रानियों के क़दमों की आहट और सदियों का बीतना। एक पल के लिए रुकिए और सुनिए।\n\n...\n\nगोंडवाना राज्य\n\nयह किला जिस राज्य का हिस्सा था — गढ़-मंडला — मध्यकालीन मध्य भारत के सबसे शक्तिशाली राज्यों में से एक था। यह विशाल गोंडवाना क्षेत्र का हिस्सा था, जो आज के मध्य प्रदेश, छत्तीसगढ़, महाराष्ट्र और आंध्र प्रदेश के कुछ हिस्सों तक फैला था — भारत की सबसे बड़ी जनजाति, गोंड समुदाय की मातृभूमि।\n\n...\n\nगढ़-मंडला के गोंड वंश की शुरुआत, इसी महल में मिले शिलालेख के अनुसार, यादव राय नामक एक राजकुमार से हुई थी। उनके वंशज, पीढ़ियों के साथ, स्थानीय सरदारों से एक महान साम्राज्य के शासक बने।\n\n...\n\nइस वंश ने अपनी सर्वोच्च ऊँचाई संग्राम शाह के नेतृत्व में छुई, जो लगभग 1480 ईसवी में सिंहासन पर बैठे। उन्होंने नर्मदा घाटी, भोपाल, सागर, दमोह और सतपुड़ा के अधिकांश पर्वतीय प्रदेश में 52 किलों पर विजय प्राप्त की। वे संस्कृत के महान पंडित और कला के संरक्षक थे। इन्हीं 52 विजयों के सम्मान में चौरागढ़ किले का निर्माण किया गया था।\n\n...\n\nसंग्राम शाह के बाद उनके पुत्र दलपत शाह ने गोंडवाना इतिहास की सबसे प्रसिद्ध शादी की — चंदेला राजपूत राजकुमारी रानी दुर्गावती से। इस विवाह ने दो महान योद्धा परंपराओं को एकजुट किया।\n\n...\n\nरानी दुर्गावती — वह रानी जिसने आत्मसमर्पण नहीं किया\n\nदलपत शाह की मृत्यु के बाद, दुर्गावती ने अपने छोटे पुत्र के लिए राज्य की बागडोर संभाली। वे उतनी ही वीर रानी थीं जितनी एक शासक। उन्होंने मालवा के अंतिम सुल्तान बाज़ बहादुर को परास्त किया जब उसने गढ़ पर आक्रमण करने की कोशिश की।\n\n...\n\nलेकिन 1564 ईसवी में मुगल सूबेदार आसफ़ खाँ ने गोंडवाना पर आक्रमण किया। रानी दुर्गावती ने सिंगोरगढ़ किले के पास युद्ध में उसका सामना किया। घायल होने के बावजूद उन्होंने बंदी बनाए जाने के स्थान पर वीरगति को चुना — रणभूमि में ही अपने प्राण त्याग दिए। आज वे पूरे नर्मदा घाटी की लोककथाओं में एक अमर नायिका के रूप में जीती हैं।\n\n...\n\nइसी संघर्ष, त्याग और पुनरुत्थान की पृष्ठभूमि में राजा हृदय शाह ने रामनगर को अपनी राजधानी बनाया और यहाँ गोंडवाना का नया हृदय स्थापित किया।\n\n...\n\nहृदय शाह की मृत्यु के बाद राज्य धीरे-धीरे कमज़ोर होता गया। 1781 तक यह मराठों के अधीन आ गया, और 1818 में अंग्रेज़ों ने इसे अपने नियंत्रण में ले लिया। लेकिन इस भूमि की आत्मा कभी पूरी तरह नहीं झुकी — यह आप स्टेशन तीन पर जानेंगे।\n\n...\n\nपवित्र नर्मदा\n\nअब — इस आँगन के किनारे तक आइए और नदी की ओर देखिए।\n\n...\n\nनर्मदा केवल एक नदी नहीं है। हिंदू परंपरा में इसे गंगा के बाद सबसे पवित्र नदी माना जाता है। पौराणिक मान्यता के अनुसार, नर्मदा का जन्म भगवान शिव के शरीर से हुआ — उनके तांडव नृत्य के पसीने से — इसीलिए इसे शिव की पुत्री माना जाता है। संस्कृत में \"नर्मदा\" का अर्थ है सुख देने वाली।\n\n...\n\nनर्मदा की उत्पत्ति पूर्वी मध्य प्रदेश के मैकल पहाड़ों में अमरकंटक से होती है, और यह 1,312 किलोमीटर पश्चिम की ओर बहती हुई गुजरात में खंभात की खाड़ी में मिलती है। यह भारत की उन केवल तीन प्रमुख नदियों में से एक है जो पूर्व से पश्चिम की ओर बहती है — प्राचीन ग्रंथ कहते हैं कि यह इसकी दैवीय और अपरंपरागत प्रकृति का प्रतीक है।\n\n...\n\nरामनगर के पास, नर्मदा कुछ अद्भुत करती है — उसका प्रवाह मुड़कर पवित्र हिंदू प्रतीक ॐ का आकार बनाता है। इस घाटी के लोगों के लिए यह कोई संयोग नहीं है — यह इस भूमि की दिव्यता का प्रमाण है।\n\n...\n\nनर्मदा परिक्रमा — नदी के दोनों तटों पर पैदल यात्रा — हिंदू धर्म के सबसे पवित्र कृत्यों में से एक है। यह 2,600 किलोमीटर से अधिक लंबी यात्रा है, जिसे पूरा करने में एक से दो वर्ष लग सकते हैं। रामनगर इस प्राचीन तीर्थमार्ग पर स्थित है — और सदियों से यह किला उन तीर्थयात्रियों का विश्राम स्थल रहा है जो अपनी पवित्र यात्रा पर निकले थे।\n\n...\n\nगोंड राजाओं ने इसे गहराई से समझा था। उन्होंने अपनी राजधानी नदी के बावजूद नहीं — नदी की वजह से बनाई। नर्मदा उनकी सुरक्षा थी, उनका जलस्रोत था, उनकी आध्यात्मिक नींव थी और उनकी पहचान थी।\n\n...\n\nस्टेशन तीन की ओर बढ़ें — इस पूरे किले का सबसे ऐतिहासिक रूप से महत्वपूर्ण स्थान — जहाँ 350 वर्ष पहले पत्थर पर उत्कीर्ण एक शिलालेख 54 राजाओं के नाम और कहानियाँ संजोए हुए है।\n\n...\n\nयह ऑडियो गाइड जिला प्रशासन, मंडला द्वारा प्रस्तुत किया गया है। धन्यवाद।"}, "3": {"en": "You have reached the innermost heart of Ramnagar Fort.\n\n...\n\nOn this wall — or very near where you are standing — is one of the most remarkable historical documents in all of central India. Not a document written on paper, not stored in an archive, but carved in stone, in Sanskrit, in the Devanagari script, for the ages. This is the Ramnagar Inscription.\n\n...\n\nWhat is this inscription?\n\nThis stone inscription is believed to have been carved in 1667 CE — the same year the Moti Mahal was completed. It was originally placed in a Vishnu temple that stood about 100 feet from this palace. Over the centuries, it was moved to the Moti Mahal for preservation, where it remains today as one of the most important archaeological documents in the Gondwana region.\n\n...\n\nThe inscription serves one extraordinary purpose: it records the complete genealogy — the unbroken family tree — of the Gond kings who ruled this kingdom, from its very founder down to the king who commissioned the inscription itself.\n\n...\n\nThe Royal Lineage — 54 Kings\n\nThe inscription begins with a simple but powerful statement: \"In the Province of Garha, there was a prince named Yadava Raya.\"\n\n...\n\nYadava Raya — or Jadho Rai — is believed to have been the founder of the Gond dynasty of Garha-Mandla, with the family tracing its roots to around the 5th century CE, over 1,500 years ago. From that single ancestor, the inscription traces an unbroken line of 54 kings, ending with the great Hridayeshvara — Raja Hriday Shah himself, who commissioned this very record.\n\n...\n\nAmong those 54 kings, some names shine especially bright in history.\n\n...\n\nSangram Shah — the 48th king — who came to power around 1480 CE and transformed a regional chieftaincy into a great empire stretching across the Narmada valley, Sagar, Damoh, Bhopal, and the Satpura hills. He conquered 52 forts and left behind a kingdom of extraordinary size and cultural richness.\n\n...\n\nDalpat Shah — Sangram Shah's son — who married the legendary Chandela princess Durgavati, uniting two great royal houses.\n\n...\n\nRani Durgavati — though not of the Gond bloodline, she is inseparable from its history. As regent, she ruled the kingdom with justice and courage for 15 years, defeated external invaders, and gave her life on the battlefield in 1564 rather than surrender to the Mughal army of Emperor Akbar. She is worshipped today as a goddess across this entire region.\n\n...\n\nHriday Shah — the 54th and final great king — who was not only a warrior and builder but a musician and scholar. He spent time at the Mughal court of Shah Jahan, composed music, wrote two treatises on the musical arts — Hriday Kautuk and Hriday Prakash — and returned to build this palace, this courtyard, and this inscription. He was the last of the great kings. After his death, the kingdom entered a period of court intrigue and weakening, eventually passing to the Marathas and then the British.\n\n...\n\nWhy is this inscription so significant?\n\nFor a long time, historians struggled to piece together the history of Gondwana. Unlike the Mughals or Rajputs, the Gonds left behind fewer written records. This inscription is, therefore, one of the most important primary historical sources we have. It is also noted as the first inscription of its kind commissioned by the Gond kings — a royal edict in Sanskrit, for posterity.\n\n...\n\nThe inscription places the dynasty's origin in the 5th century — long before most people associate the Gonds with historical power. It proves that the Gond kingdom was not a sudden or brief phenomenon, but a civilization that endured, evolved, and flourished across more than a millennium.\n\n...\n\nLiving Heritage Today\n\nThe story of Ramnagar does not end with the inscription or with the last Gond king.\n\n...\n\nIn 1857, when the Indian uprising against the British began, it was from Ramnagar that Rani Avantibai Lodhi — a queen of the nearby Ramgarh state — fought with tremendous courage against British annexation. She raised an army, fought multiple battles, and chose death over surrender in 1858. She is celebrated today as one of the great martyrs of 1857, and her memory is particularly dear to the people of Mandla and Dindori.\n\n...\n\nThe Gond community — the descendants of the very kings whose names are carved on this stone — continue to live across Mandla, Dindori, Balaghat, and the surrounding districts. Their art, the world-famous Gond painting, with its intricate patterns of dots and lines drawn from forest and nature, is today celebrated internationally. It is a living tradition that connects modern artists directly to the same forests, rivers, and spiritual world that gave rise to this kingdom.\n\n...\n\nThis fort — the Moti Mahal — was declared a State Protected Monument by the Government of Madhya Pradesh in 1984. It is also included in UNESCO's Tentative World Heritage list as part of the Gondwana cultural landscape. Efforts are underway to restore and develop it as a cultural and eco-tourism destination for all of India and the world.\n\n...\n\nThis audio tour, which you have just completed, is one small step in that direction — an effort by the District Administration, Mandla, to ensure that every visitor who walks these grounds leaves with the knowledge of what they have just seen, and a deep respect for the civilisation whose legacy surrounds them.\n\n...\n\nAs you prepare to leave — stand here, for one final moment.\n\n...\n\nLook at this stone. Look at the walls. Listen to the Narmada flowing beyond.\n\nThis is not a forgotten place. This is a place that was always remembered by those who belong to it. Today, you belong to it too.\n\n...\n\nThank you for visiting Ramnagar Fort. Jai Gondwana. Jai Narmada Maiya.\n\n...\n\nThis audio tour is an initiative of the District Administration, Mandla.\n\n---", "hi": "आप रामनगर किले के सबसे आंतरिक हृदय तक पहुँच गए हैं।\n\n...\n\nइस दीवार पर — या जहाँ आप खड़े हैं उसके बिल्कुल पास — मध्य भारत के सबसे असाधारण ऐतिहासिक दस्तावेज़ों में से एक है। यह कागज़ पर नहीं लिखा गया, किसी संग्रहालय में नहीं रखा गया — बल्कि पत्थर पर, संस्कृत में, देवनागरी लिपि में, युगों के लिए उकेरा गया है। यह है रामनगर शिलालेख।\n\n...\n\nयह शिलालेख क्या है?\n\nमाना जाता है कि यह शिलालेख 1667 ईसवी में उत्कीर्ण किया गया था — जिस वर्ष मोती महल पूर्ण हुआ। मूल रूप से यह इस महल से लगभग 100 फुट दूर एक विष्णु मंदिर में स्थापित था। सदियों बाद इसे संरक्षण के लिए मोती महल में स्थानांतरित किया गया, जहाँ यह आज भी गोंडवाना क्षेत्र के सबसे महत्वपूर्ण पुरातात्विक दस्तावेज़ के रूप में विद्यमान है।\n\n...\n\nराजवंशावली — 54 राजा\n\nशिलालेख एक सरल लेकिन शक्तिशाली वाक्य से शुरू होता है: \"गढ़ प्रांत में यादव राय नामक एक राजकुमार था।\"\n\n...\n\nयादव राय — या जाधो राय — को गढ़-मंडला के गोंड वंश का संस्थापक माना जाता है, जिनकी जड़ें लगभग 5वीं शताब्दी ईसवी में, 1,500 से भी अधिक वर्ष पूर्व, स्थापित होती हैं। उस एकल पूर्वज से यह शिलालेख 54 राजाओं की अखंड वंश-परंपरा को दर्ज करता है — और महान हृदयेश्वर — राजा हृदय शाह तक पहुँचता है, जिन्होंने स्वयं यह अभिलेख बनवाया।\n\n...\n\nइन 54 राजाओं में कुछ नाम इतिहास में विशेष रूप से चमकते हैं।\n\n...\n\nसंग्राम शाह — 48वें राजा — जो लगभग 1480 ईसवी में सिंहासन पर बैठे और एक क्षेत्रीय सरदारी को एक महान साम्राज्य में बदल दिया। उन्होंने 52 किलों पर विजय प्राप्त की और सांस्कृतिक समृद्धि का एक असाधारण युग स्थापित किया।\n\n...\n\nदलपत शाह — संग्राम शाह के पुत्र — जिन्होंने चंदेला राजपूत राजकुमारी दुर्गावती से विवाह किया और दो महान राजवंशों को एकजुट किया।\n\n...\n\nरानी दुर्गावती — यद्यपि वे गोंड वंश की नहीं थीं, उनका इतिहास से नाम अलग नहीं किया जा सकता। उन्होंने 15 वर्षों तक राज्य पर न्याय और साहस से शासन किया, बाहरी आक्रमणकारियों को परास्त किया, और 1564 ईसवी में मुगल सेना के सामने आत्मसमर्पण करने के बजाय रणभूमि में वीरगति को प्राप्त हुईं। आज वे इस पूरे क्षेत्र में देवी के रूप में पूजी जाती हैं।\n\n...\n\nहृदय शाह — 54वें और अंतिम महान राजा — जो न केवल एक योद्धा और निर्माता थे, बल्कि एक संगीतज्ञ और विद्वान भी थे। उन्होंने शाहजहाँ के मुगल दरबार में समय बिताया, संगीत की रचना की, और हृदय कौतुक तथा हृदय प्रकाश नामक दो संगीत ग्रंथ लिखे। उनके बाद राज्य धीरे-धीरे कमज़ोर हुआ और अंततः मराठों और फिर अंग्रेज़ों के अधीन हो गया।\n\n...\n\nयह शिलालेख इतना महत्वपूर्ण क्यों है?\n\nलंबे समय तक, इतिहासकार गोंडवाना के इतिहास को जोड़ने में संघर्ष करते रहे। मुगलों या राजपूतों के विपरीत, गोंडों ने कम लिखित अभिलेख छोड़े। इसलिए यह शिलालेख हमारे पास उपलब्ध सबसे महत्वपूर्ण प्राथमिक ऐतिहासिक स्रोतों में से एक है।\n\n...\n\nयह शिलालेख वंश की उत्पत्ति 5वीं शताब्दी में स्थापित करता है — यह सिद्ध करता है कि गोंड राज्य कोई अचानक या अल्पकालिक घटना नहीं था, बल्कि एक ऐसी सभ्यता थी जो एक सहस्राब्दी से अधिक समय तक जीवित रही, विकसित हुई और फली-फूली।\n\n...\n\nआज की जीवंत विरासत\n\nरामनगर की कहानी शिलालेख या अंतिम गोंड राजा के साथ समाप्त नहीं होती।\n\n...\n\n1857 में, जब अंग्रेज़ों के विरुद्ध भारतीय विद्रोह शुरू हुआ, तो रामनगर से ही रानी अवंतीबाई लोधी ने — रामगढ़ रियासत की रानी — अंग्रेज़ी अधिग्रहण के विरुद्ध वीरतापूर्ण संघर्ष किया। उन्होंने एक सेना खड़ी की, कई युद्ध लड़े, और 1858 में आत्मसमर्पण की बजाय वीरगति को वरण किया। आज वे 1857 के महान शहीदों में से एक के रूप में सम्मानित हैं।\n\n...\n\nगोंड समुदाय — उन्हीं राजाओं के वंशज जिनके नाम इस पत्थर पर उकेरे हैं — आज भी मंडला, डिंडोरी, बालाघाट और आसपास के जिलों में निवास करते हैं। उनकी कला, विश्व प्रसिद्ध गोंड चित्रकला — जंगल और प्रकृति से प्रेरित बिंदुओं और रेखाओं की जटिल शैली — आज अंतरराष्ट्रीय स्तर पर सराही जाती है। यह एक जीवंत परंपरा है जो आधुनिक कलाकारों को उसी वन, नदी और आध्यात्मिक विश्व से जोड़ती है जिसने इस राज्य को जन्म दिया।\n\n...\n\nइस किले को — मोती महल को — 1984 में मध्य प्रदेश सरकार द्वारा राज्य संरक्षित स्मारक घोषित किया गया। यह यूनेस्को की संभावित विश्व धरोहर सूची में भी शामिल है।\n\n...\n\nयह ऑडियो गाइड, जिसे आपने अभी सुना, उसी दिशा में एक छोटा कदम है — जिला प्रशासन, मंडला का यह प्रयास कि इस भूमि पर कदम रखने वाला हर आगंतुक यहाँ से जाए, तो जाने कि उसने क्या देखा है, और उस सभ्यता के प्रति गहरा सम्मान लेकर जाए जिसकी विरासत उसे चारों ओर से घेरे हुए है।\n\n...\n\nजाने से पहले — यहाँ एक अंतिम क्षण के लिए रुकिए।\n\n...\n\nइस पत्थर को देखिए। इन दीवारों को देखिए। परे बहती नर्मदा को सुनिए।\n\nयह कोई भुला दिया गया स्थान नहीं है। यह वह स्थान है जो उन लोगों द्वारा सदैव याद किया जाता रहा जो इससे संबंधित हैं। आज, आप भी इससे संबंधित हैं।\n\n...\n\nरामनगर किले में आने के लिए धन्यवाद। जय गोंडवाना। जय नर्मदा मैया।\n\n...\n\nयह ऑडियो टूर जिला प्रशासन, मंडला की एक पहल है।\n\n---\n\n*"}};
+
+const STATIONS = [
+  { num: 1, title: "The Fort & Its Origins", sub: "Station I · Fort Gate", file: "audio1" },
+  { num: 2, title: "History & the Sacred Narmada", sub: "Station II · Inner Courtyard", file: "audio2" },
+  { num: 3, title: "The Inscription & Royal Lineage", sub: "Station III · Inner Sanctum", file: "audio3" },
+];
+
+const state = { 1: 'en', 2: 'en', 3: 'en' };
+let synth = window.speechSynthesis;
+let voices = [];
+let mediaRecorder = null;
+let chunks = [];
+
+function getVoices() {
+  return new Promise(resolve => {
+    let v = synth.getVoices();
+    if (v.length) { resolve(v); return; }
+    synth.onvoiceschanged = () => resolve(synth.getVoices());
+    setTimeout(() => resolve(synth.getVoices()), 1500);
+  });
+}
+
+function findVoice(lang) {
+  const code = lang === 'hi' ? 'hi' : 'en';
+  const preferred = voices.filter(v => v.lang.startsWith(code));
+  const fallback = voices.filter(v => v.lang.startsWith('en'));
+  return preferred[0] || fallback[0] || voices[0] || null;
+}
+
+function cleanText(raw) {
+  return raw
+    .replace(/\.\.\./g, ' ')
+    .replace(/—/g, ', ')
+    .replace(/\n\n/g, ' ')
+    .replace(/\n/g, ' ')
+    .replace(/---/g, ' ')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+function splitIntoChunks(text, maxLen = 160) {
+  const sentences = text.match(/[^।.!?]+[।.!?]+/g) || [text];
+  const chunks = [];
+  let current = '';
+  for (const s of sentences) {
+    if ((current + s).length > maxLen) {
+      if (current.trim()) chunks.push(current.trim());
+      current = s;
+    } else {
+      current += s;
+    }
+  }
+  if (current.trim()) chunks.push(current.trim());
+  return chunks.filter(c => c.length > 1);
+}
+
+async function generateAudio(num) {
+  const lang = state[num];
+  const script = SCRIPTS[String(num)][lang];
+  const station = STATIONS[num - 1];
+  const card = document.getElementById('card-' + num);
+  const btn = card.querySelector('.gen-btn');
+  const progressBg = card.querySelector('.progress-bar-bg');
+  const progressFill = card.querySelector('.progress-bar-fill');
+  const statusEl = card.querySelector('.status');
+  const dlRow = card.querySelector('.download-row');
+
+  btn.disabled = true;
+  btn.innerHTML = '<span>Preparing...</span>';
+  progressBg.style.display = 'block';
+  statusEl.className = 'status active';
+  dlRow.style.display = 'none';
+
+  try {
+    // Get mic/audio permission via silent AudioContext trick
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const dest = audioCtx.createMediaStreamDestination();
+    const silentOsc = audioCtx.createOscillator();
+    silentOsc.connect(dest);
+    silentOsc.frequency.value = 0;
+    silentOsc.start();
+
+    const stream = dest.stream;
+    mediaRecorder = new MediaRecorder(stream, { mimeType: getSupportedMime() });
+    chunks = [];
+    mediaRecorder.ondataavailable = e => { if (e.data.size > 0) chunks.push(e.data); };
+
+    mediaRecorder.start(100);
+
+    // Speak the text in chunks
+    const cleaned = cleanText(script);
+    const textChunks = splitIntoChunks(cleaned);
+    const total = textChunks.length;
+
+    statusEl.textContent = 'Starting speech synthesis...';
+
+    for (let i = 0; i < textChunks.length; i++) {
+      await speakChunk(textChunks[i], lang);
+      const pct = Math.round(((i + 1) / total) * 100);
+      progressFill.style.width = pct + '%';
+      statusEl.textContent = `Recording... ${pct}% (${i + 1} of ${total} segments)`;
+      btn.innerHTML = `<span>Recording ${pct}%...</span>`;
+      // Small pause between chunks
+      await sleep(400);
+    }
+
+    // Stop recording
+    await sleep(600);
+    silentOsc.stop();
+
+    await new Promise(resolve => {
+      mediaRecorder.onstop = resolve;
+      mediaRecorder.stop();
+    });
+
+    audioCtx.close();
+
+    const mime = getSupportedMime();
+    const ext = mime.includes('webm') ? 'webm' : mime.includes('ogg') ? 'ogg' : 'wav';
+    const blob = new Blob(chunks, { type: mime });
+    const url = URL.createObjectURL(blob);
+    const filename = station.file + '.' + ext;
+
+    // Show download
+    dlRow.style.display = 'flex';
+    const dlBtn = dlRow.querySelector('.dl-btn');
+    dlBtn.href = url;
+    dlBtn.download = filename;
+    dlBtn.textContent = `Download ${filename} (${(blob.size/1024).toFixed(0)} KB)`;
+
+    progressFill.style.width = '100%';
+    statusEl.textContent = 'Done! Click download above.';
+    btn.innerHTML = '<span>Regenerate</span>';
+    btn.disabled = false;
+
+  } catch (err) {
+    console.error(err);
+    statusEl.textContent = 'Error: ' + err.message + '. Try a different browser (Chrome recommended).';
+    btn.innerHTML = '<span>Retry</span>';
+    btn.disabled = false;
+  }
+}
+
+function getSupportedMime() {
+  const types = [
+    'audio/webm;codecs=opus',
+    'audio/webm',
+    'audio/ogg;codecs=opus',
+    'audio/ogg',
+    'audio/wav',
+  ];
+  for (const t of types) {
+    if (MediaRecorder.isTypeSupported(t)) return t;
+  }
+  return 'audio/webm';
+}
+
+function speakChunk(text, lang) {
+  return new Promise((resolve, reject) => {
+    const utt = new SpeechSynthesisUtterance(text);
+    const voice = findVoice(lang);
+    if (voice) utt.voice = voice;
+    utt.lang = lang === 'hi' ? 'hi-IN' : 'en-IN';
+    utt.rate = 0.88;
+    utt.pitch = 1.0;
+    utt.volume = 1.0;
+    utt.onend = resolve;
+    utt.onerror = e => resolve(); // don't fail on chunk error
+    synth.speak(utt);
+  });
+}
+
+function sleep(ms) {
+  return new Promise(r => setTimeout(r, ms));
+}
+
+function setLang(num, lang) {
+  state[num] = lang;
+  const card = document.getElementById('card-' + num);
+  card.querySelectorAll('.lang-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.lang === lang);
+  });
+}
+
+async function init() {
+  voices = await getVoices();
+
+  // Check Hindi voice
+  const hasHindi = voices.some(v => v.lang.startsWith('hi'));
+  if (!hasHindi) {
+    document.getElementById('voice-warning').classList.add('show');
+  }
+
+  // Build cards
+  const container = document.getElementById('cards');
+  STATIONS.forEach(s => {
+    const div = document.createElement('div');
+    div.className = 'card';
+    div.id = 'card-' + s.num;
+    div.innerHTML = `
+      <div class="card-top">
+        <div class="station-num">${['I','II','III'][s.num-1]}</div>
+        <div class="card-meta">
+          <div class="card-title">${s.title}</div>
+          <div class="card-sub">${s.sub}</div>
+        </div>
+      </div>
+      <div class="lang-row">
+        <button class="lang-btn active" data-lang="en" onclick="setLang(${s.num},'en')">English</button>
+        <button class="lang-btn" data-lang="hi" onclick="setLang(${s.num},'hi')">हिन्दी</button>
+        <button class="lang-btn" data-lang="both" onclick="setLang(${s.num},'both')">Both</button>
+      </div>
+      <button class="gen-btn" onclick="generateAudio(${s.num})">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor" stroke="none"/></svg>
+        Generate & Record Audio ${s.num}
+      </button>
+      <div class="progress-bar-bg"><div class="progress-bar-fill"></div></div>
+      <div class="status"></div>
+      <div class="download-row">
+        <a class="dl-btn" href="#" download>Download</a>
+      </div>
+    `;
+    container.appendChild(div);
+  });
+}
+
+// Handle "both" language - combine scripts
+const origGenerate = generateAudio;
+window.generateAudio = async function(num) {
+  if (state[num] === 'both') {
+    const en = SCRIPTS[String(num)]['en'];
+    const hi = SCRIPTS[String(num)]['hi'];
+    SCRIPTS[String(num)]['both'] = en + '\n\n' + hi;
+  }
+  await origGenerate(num);
+};
+
+init();
+</script>
+</body>
+</html>

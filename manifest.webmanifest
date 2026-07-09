@@ -1,0 +1,14 @@
+{
+  "name": "Mandla Heritage & Eco-Tourism",
+  "short_name": "Mandla Tourism",
+  "description": "Audio guide tour for Ramnagar Fort, Sita Raptan, Ajgar Dadar and Mahishmati Ghat — District Administration, Mandla",
+  "start_url": "index.html",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#2C2416",
+  "theme_color": "#2C2416",
+  "lang": "en",
+  "icons": [
+    { "src": "mandla_tourism_logo.jpeg", "sizes": "512x512", "type": "image/jpeg" }
+  ]
+}

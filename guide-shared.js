@@ -10,7 +10,7 @@
 
   var SITE_META = {
     ramnagar:   { total: 7, param: "qr",    player: "station.html",           landing: "ramnagar-landing.html" },
-    sita:       { total: 4, param: "track", player: "sita-raptan.html",       landing: "sita-raptan-landing.html" },
+    sita:       { total: 6, param: "track", player: "sita-raptan.html",       landing: "sita-raptan-landing.html" },
     ajgar:      { total: 3, param: "track", player: "ajgar-dadar.html",       landing: "ajgar-dadar-landing.html" },
     mahishmati: { total: 5, param: "track", player: "mahishmati-ghat.html",   landing: "mahishmati-ghat-landing.html" }
   };
@@ -170,8 +170,13 @@
     var toolbar = document.createElement("div");
     toolbar.className = "guide-toolbar";
     toolbar.id = "guide-toolbar";
+    var shareIcon =
+      '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>' +
+      '<line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/><line x1="15.4" y1="6.5" x2="8.6" y2="10.5"/>' +
+      '</svg>';
     toolbar.innerHTML =
-      '<button class="guide-fab" id="guide-share-fab" aria-label="Share this page" title="Share">⤴</button>' +
+      '<button class="guide-fab" id="guide-share-fab" aria-label="Share this page" title="Share">' + shareIcon + '</button>' +
       '<button class="guide-fab" id="guide-a11y-fab" aria-label="Display settings" title="Display settings">Aa</button>';
     document.body.appendChild(toolbar);
 
@@ -217,6 +222,30 @@
   }
 
   // ── offline download button (landing pages) ──
+  function currentPageLang() {
+    var hiTab = document.getElementById("tab-hi");
+    return (hiTab && hiTab.classList.contains("active")) ? "hi" : "en";
+  }
+
+  var OFFLINE_STRINGS = {
+    en: {
+      idle: "⬇ Download audio for offline use",
+      downloading: function (done, total) { return "Downloading… " + done + "/" + total; },
+      available: "✓ Available offline",
+      partial: function (ok, total) { return "✓ " + ok + "/" + total + " tracks saved — rest not recorded yet"; },
+      none: "Audio not recorded yet — check back soon",
+      failed: "Download failed — check your connection"
+    },
+    hi: {
+      idle: "⬇ ऑफ़लाइन उपयोग हेतु ऑडियो डाउनलोड करें",
+      downloading: function (done, total) { return "डाउनलोड हो रहा है… " + done + "/" + total; },
+      available: "✓ ऑफ़लाइन उपलब्ध",
+      partial: function (ok, total) { return "✓ " + ok + "/" + total + " ट्रैक सहेजे गए — बाकी अभी रिकॉर्ड नहीं हुए"; },
+      none: "ऑडियो अभी रिकॉर्ड नहीं हुआ है — जल्द जाँचें",
+      failed: "डाउनलोड विफल — अपना कनेक्शन जाँचें"
+    }
+  };
+
   function addOfflineButton(site, files, mountAfterSelector) {
     if (!("caches" in window)) return; // unsupported browser — skip silently
     var mounts = document.querySelectorAll(mountAfterSelector || ".lang-switcher");
@@ -226,36 +255,72 @@
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "guide-offline-btn";
-      btn.textContent = "⬇ Download audio for offline use";
       mount.parentNode.insertBefore(btn, mount.nextSibling);
+
+      var busy = false;
+      var state = { mode: "idle", ok: 0, total: files.length };
+
+      function render() {
+        var s = OFFLINE_STRINGS[currentPageLang()];
+        if (state.mode === "idle") btn.textContent = s.idle;
+        else if (state.mode === "downloading") btn.textContent = s.downloading(state.ok, state.total);
+        else if (state.mode === "available") btn.textContent = s.available;
+        else if (state.mode === "partial") btn.textContent = s.partial(state.ok, state.total);
+        else if (state.mode === "none") btn.textContent = s.none;
+        else if (state.mode === "failed") btn.textContent = s.failed;
+      }
+      render();
+
+      // re-render (in current language) whenever the page's language toggle is used,
+      // but never interrupt an in-progress download
+      document.addEventListener("click", function (e) {
+        if (!busy && e.target.closest && e.target.closest(".lang-tab")) render();
+      });
 
       caches.open(AUDIO_CACHE).then(function (cache) {
         cache.keys().then(function (keys) {
           var cachedNames = keys.map(function (r) { return r.url.split("/").pop(); });
-          var allCached = files.every(function (f) { return cachedNames.indexOf(f) !== -1; });
-          if (allCached) btn.textContent = "✓ Available offline";
+          var ok = files.filter(function (f) { return cachedNames.indexOf(f) !== -1; }).length;
+          if (ok === files.length) { state = { mode: "available", ok: ok, total: files.length }; }
+          else if (ok > 0) { state = { mode: "partial", ok: ok, total: files.length }; }
+          render();
         });
       });
 
       btn.addEventListener("click", function () {
+        if (busy) return;
+        busy = true;
         btn.disabled = true;
-        var done = 0;
+        var doneCount = 0;
+        var okCount = 0;
         caches.open(AUDIO_CACHE).then(function (cache) {
           var tasks = files.map(function (f) {
             return fetch(f, { cache: "reload" }).then(function (res) {
-              if (res.ok) return cache.put(f, res);
+              if (res.ok) { okCount++; return cache.put(f, res); }
             }).catch(function () {}).then(function () {
-              done++;
-              btn.textContent = "Downloading… " + done + "/" + files.length;
+              doneCount++;
+              state = { mode: "downloading", ok: doneCount, total: files.length };
+              render();
             });
           });
           Promise.all(tasks).then(function () {
-            btn.textContent = "✓ Available offline";
-            toast("Audio saved for offline listening");
+            busy = false;
+            btn.disabled = false;
+            if (okCount === 0) {
+              state = { mode: "none", ok: 0, total: files.length };
+            } else if (okCount === files.length) {
+              state = { mode: "available", ok: okCount, total: files.length };
+              toast(currentPageLang() === "hi" ? "ऑडियो ऑफ़लाइन सुनने के लिए सहेजा गया" : "Audio saved for offline listening");
+            } else {
+              state = { mode: "partial", ok: okCount, total: files.length };
+            }
+            render();
           });
         }).catch(function () {
+          busy = false;
           btn.disabled = false;
-          btn.textContent = "Download failed — check connection";
+          state = { mode: "failed", ok: 0, total: files.length };
+          render();
         });
       });
     });

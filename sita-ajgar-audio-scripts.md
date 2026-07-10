@@ -12,9 +12,11 @@
 
 # AUDIO — SITA RAPTAN
 ## Audio 1: Historical Significance
-## Audio 2: Birthplace of Luv & Kush
-## Audio 3: Footprints of Bharat
-## Audio 4: Religious Significance & Temple
+## Audio 2: Sita Mata Temple & the Kartik Purnima Mela
+## Audio 3: Valmiki's Hermitage & Sita Kutir
+## Audio 4: The Birthplace of Luv & Kush
+## Audio 5: The Ashwamedha Yagya
+## Audio 6: The Resting Place of Goddess Sita
 
 ---
 
@@ -33,7 +35,7 @@ Welcome to Sita Raptan.
 
 [PAUSE]
 
-You are standing at one of the most ancient and spiritually charged sites in the Bichhiya subdivision of Mandla district — a place where the sacred Narmada River, the memory of the Ramayana, and the history of two great epics meet in a single, extraordinary location.
+You are standing at one of the most ancient and spiritually charged sites in the Bichhiya subdivision of Mandla district — a place where the sacred Surpan River, the memory of the Ramayana, and the history of two great epics meet in a single, extraordinary location.
 
 [PAUSE]
 
@@ -49,7 +51,7 @@ To understand this site, you must first understand the forest that surrounds it.
 
 [PAUSE]
 
-The Valmiki Ramayana tells us that Dandakaranya stretched from the Narmada River in the north to the Godavari in the south — covering what are today the forests of Madhya Pradesh, Chhattisgarh, Maharashtra, Odisha and Telangana. This is not myth distant from this place. You are standing within the northern edge of that sacred forest landscape.
+The Valmiki Ramayana tells us that Dandakaranya stretched from the Narmada River in the north to the Godavari in the south — covering what are today the forests of Madhya Pradesh, Chhattisgarh, Maharashtra, Odisha and Telangana. This is not myth distant from this place. You are standing within the northern edge of that sacred forest landscape, where the Surpan River — a quiet tributary within this wider Narmada watershed — flows past this very ground.
 
 [PAUSE]
 
@@ -59,25 +61,21 @@ Rama, Sita, and Lakshmana are described to have spent the majority of their four
 
 **The Ram Van Gaman Path**
 
-The path that Rama walked through central India is today identified as the Ram Van Gaman Path — the Route of Rama's Forest Journey. Sites along this route, from Chitrakoot in the north to Panchavati in the south, are identified in regional tradition and in Puranic literature as places where events of the Ramayana occurred. Sita Raptan, on the banks of the sacred Narmada, is one of these remembered waypoints — a place where the forest queen paused, rested, and touched this earth.
+The path that Rama walked through central India is today identified as the Ram Van Gaman Path — the Route of Rama's Forest Journey. Sites along this route, from Chitrakoot in the north to Panchavati in the south, are identified in regional tradition and in Puranic literature as places where events of the Ramayana occurred. Sita Raptan, on the banks of the sacred Surpan, is one of these remembered waypoints — a place where the forest queen paused, rested, and touched this earth.
 
 [PAUSE]
 
-**Why the Narmada Valley?**
+**Why This Forest?**
 
-The forests of this Narmada valley — the Satpura ranges, the dense teak and sal forests, the black basalt rocks, the river's own sacred course — match the description of the Dandakaranya with a precision that strikes any reader of the Ramayana who visits this landscape. Ancient rishis and hermits established their ashrams here precisely because of the sanctity, isolation, and natural power of these forests. It was through these forests, to these hermitages, that Rama came.
-
-[PAUSE]
-
-For centuries — longer than any living memory reaches — the people of this valley have known this site as Sita Raptan. The name was not given by scholars. It was preserved by the memory of generations, passed from parent to child, from pujari to devotee, from pilgrim to pilgrim on the Narmada Parikrama path.
+The forests around the Surpan — the Satpura ranges, the dense teak and sal forests, the black basalt rocks, the river's own quiet course — match the description of the Dandakaranya with a precision that strikes any reader of the Ramayana who visits this landscape. Ancient rishis and hermits established their ashrams here precisely because of the sanctity, isolation, and natural power of these forests. It was through these forests, to these hermitages, that Rama came.
 
 [PAUSE]
 
-The Narmada Parikrama — the sacred circumambulation of the Narmada River — is one of the most ancient and demanding of Hindu pilgrimages, covering over two thousand six hundred kilometres along both banks of the river. Pilgrims undertaking this journey have passed this site for as long as the pilgrimage has existed, stopping to offer prayer, recognising in Sita Raptan a place of layered sanctity — where the river's own power and the memory of the Ramayana converge.
+For centuries — longer than any living memory reaches — the people of this valley have known this site as Sita Raptan. The name was not given by scholars. It was preserved by the memory of generations, passed from parent to child, from pujari to devotee, from pilgrim to pilgrim who came this way.
 
 [PAUSE]
 
-Please proceed to Audio Two, where you will learn about the birthplace of Luv and Kush — the twin sons of Sita — born in this very forest.
+Please proceed to Audio Two, where you will learn about the Sita Mata Temple and the great Kartik Purnima mela held here each year.
 
 [PAUSE]
 
@@ -95,7 +93,7 @@ Thank you. This audio tour is an initiative of the District Administration, Mand
 
 [PAUSE]
 
-आप मंडला जिले की बिछिया उपखंड के सबसे प्राचीन और आध्यात्मिक रूप से समृद्ध स्थलों में से एक पर खड़े हैं — एक ऐसा स्थान जहाँ पवित्र नर्मदा नदी, रामायण की स्मृति, और दो महान महाकाव्यों का इतिहास एक असाधारण स्थल पर मिलते हैं।
+आप मंडला जिले की बिछिया उपखंड के सबसे प्राचीन और आध्यात्मिक रूप से समृद्ध स्थलों में से एक पर खड़े हैं — एक ऐसा स्थान जहाँ पवित्र सुरपन नदी, रामायण की स्मृति, और दो महान महाकाव्यों का इतिहास एक असाधारण स्थल पर मिलते हैं।
 
 [PAUSE]
 
@@ -111,7 +109,7 @@ Thank you. This audio tour is an initiative of the District Administration, Mand
 
 [PAUSE]
 
-वाल्मीकि रामायण हमें बताती है कि दण्डकारण्य उत्तर में नर्मदा से लेकर दक्षिण में गोदावरी तक फैला था — जिसमें आज के मध्य प्रदेश, छत्तीसगढ़, महाराष्ट्र, ओडिशा और तेलंगाना के वन शामिल हैं। यह कोई दूर की पौराणिक कथा नहीं है। आप उस पवित्र वन परिदृश्य के उत्तरी छोर पर खड़े हैं।
+वाल्मीकि रामायण हमें बताती है कि दण्डकारण्य उत्तर में नर्मदा से लेकर दक्षिण में गोदावरी तक फैला था — जिसमें आज के मध्य प्रदेश, छत्तीसगढ़, महाराष्ट्र, ओडिशा और तेलंगाना के वन शामिल हैं। यह कोई दूर की पौराणिक कथा नहीं है। आप उस पवित्र वन परिदृश्य के उत्तरी छोर पर खड़े हैं, जहाँ सुरपन नदी — इस विशाल नर्मदा जलक्षेत्र की एक शांत सहायक धारा — इसी भूमि के पास से बहती है।
 
 [PAUSE]
 
@@ -121,19 +119,21 @@ Thank you. This audio tour is an initiative of the District Administration, Mand
 
 **राम वन गमन पथ**
 
-राम ने मध्य भारत में जो मार्ग अपनाया, वह आज राम वन गमन पथ के रूप में पहचाना जाता है। इस मार्ग पर स्थित स्थल — उत्तर में चित्रकूट से लेकर दक्षिण में पंचवटी तक — क्षेत्रीय परंपरा और पौराणिक साहित्य में रामायण की घटनाओं से जुड़े स्थलों के रूप में पहचाने जाते हैं। पवित्र नर्मदा के तट पर सीता रप्तन उन्हीं स्मरणीय पड़ावों में से एक है।
+राम ने मध्य भारत में जो मार्ग अपनाया, वह आज राम वन गमन पथ के रूप में पहचाना जाता है। इस मार्ग पर स्थित स्थल — उत्तर में चित्रकूट से लेकर दक्षिण में पंचवटी तक — क्षेत्रीय परंपरा और पौराणिक साहित्य में रामायण की घटनाओं से जुड़े स्थलों के रूप में पहचाने जाते हैं। पवित्र सुरपन के तट पर सीता रप्तन उन्हीं स्मरणीय पड़ावों में से एक है।
 
 [PAUSE]
 
-सीता रप्तन का नाम विद्वानों ने नहीं दिया। इसे पीढ़ियों की स्मृति ने संजोकर रखा — माता-पिता से बच्चों तक, पुजारी से भक्त तक, नर्मदा परिक्रमा के एक तीर्थयात्री से दूसरे तक।
+**यह वन ही क्यों?**
+
+सुरपन के आसपास के वन — सतपुड़ा की श्रेणियाँ, सघन साल और सागौन के वन, काली बेसाल्ट चट्टानें, नदी की अपनी शांत धारा — दण्डकारण्य के वर्णन से इतनी सटीकता से मेल खाते हैं कि रामायण का कोई भी पाठक इस परिदृश्य को देखकर चकित रह जाता है। प्राचीन ऋषियों और तपस्वियों ने अपने आश्रम यहीं इसलिए स्थापित किए क्योंकि इन वनों में पवित्रता, एकांत और प्राकृतिक शक्ति थी। इन्हीं वनों से होकर, इन्हीं आश्रमों तक, राम यहाँ आए थे।
 
 [PAUSE]
 
-नर्मदा परिक्रमा — नर्मदा नदी की पवित्र परिक्रमा — हिंदू तीर्थयात्राओं में सबसे प्राचीन और कठिन है, जो नदी के दोनों तटों पर 2,600 किलोमीटर से अधिक की यात्रा है। इस यात्रा पर निकले तीर्थयात्री इस स्थल पर रुककर प्रार्थना करते आए हैं।
+सदियों से — किसी भी जीवित स्मृति से भी पुराने समय से — इस घाटी के लोग इस स्थल को सीता रप्तन के नाम से जानते आए हैं। यह नाम विद्वानों ने नहीं दिया। इसे पीढ़ियों की स्मृति ने संजोकर रखा — माता-पिता से बच्चों तक, पुजारी से भक्त तक, यहाँ से गुज़रने वाले एक तीर्थयात्री से दूसरे तक।
 
 [PAUSE]
 
-कृपया ऑडियो दो की ओर बढ़ें, जहाँ आप इसी वन में जन्मे सीता-पुत्रों लव और कुश के बारे में जानेंगे।
+कृपया ऑडियो दो की ओर बढ़ें, जहाँ आप सीता माता मंदिर और यहाँ प्रतिवर्ष आयोजित होने वाले भव्य कार्तिक पूर्णिमा मेले के बारे में जानेंगे।
 
 [PAUSE]
 
@@ -144,7 +144,7 @@ Thank you. This audio tour is an initiative of the District Administration, Mand
 ---
 
 # SITA RAPTAN — AUDIO 2
-## "Birthplace of Luv & Kush"
+## "Sita Mata Temple & the Kartik Purnima Mela"
 
 ---
 
@@ -158,31 +158,13 @@ Welcome back to Sita Raptan.
 
 [PAUSE]
 
-You are now entering the heart of this sacred site — the temple complex and the riverside ghat that have been the centre of devotion here for generations beyond counting.
-
-[PAUSE]
-
-**The Sanctity of the Narmada**
-
-Before we speak of the temple, we must speak of the river you can see flowing before you — the Narmada.
-
-[PAUSE]
-
-The Narmada is unlike any other river in India. It is the only river of which the Skanda Purana says: "The mere sight of the Narmada purifies. Bathing in the Ganga liberates after seven days. Bathing in the Yamuna liberates after three days. But the Narmada liberates at first sight alone." This is the extraordinary power attributed to this river — a power not matched even by the Ganga.
-
-[PAUSE]
-
-Mythology tells us the Narmada was born from the body of Lord Shiva himself — from the sweat of his cosmic Tandava dance — and is therefore his daughter, his essence flowing through stone and forest. Along her entire length of one thousand three hundred and twelve kilometres, from Amarkantak to the Arabian Sea, she is worshipped.
-
-[PAUSE]
-
-A site on the Narmada therefore begins with a profound sanctity. But Sita Raptan adds another layer — the Vaishnava sanctity of Sita's presence, the memory of the Ramayana, and the living devotion of the temple that has stood here.
+You are now entering the heart of this sacred site — the temple complex where devotion has continued for generations beyond counting, and the ground where, once each year, this entire valley comes alive with music and dance.
 
 [PAUSE]
 
 **The Sita Mata Temple**
 
-The Sita Mata Temple at Sita Raptan is among the rare temples of this entire Narmada valley dedicated to Goddess Sita as the principal deity. In most temples, Sita appears alongside Lord Rama. Here, it is Sita Mata who is the presiding divinity — the forest queen who rested at this very place, whose presence consecrated this ground, and whose grace this temple channels for every devotee who comes.
+The Sita Mata Temple at Sita Raptan is among the rare temples of this region dedicated to Goddess Sita as the principal deity. In most temples, Sita appears alongside Lord Rama. Here, it is Sita Mata who is the presiding divinity — the forest queen who rested at this very place, whose presence consecrated this ground, and whose grace this temple channels for every devotee who comes.
 
 [PAUSE]
 
@@ -190,23 +172,29 @@ The murti of Sita Mata is enshrined in an attitude of gentle repose — reflecti
 
 [PAUSE]
 
-Daily puja is performed three times — at dawn, at noon, and at dusk — as it has been performed for generations. The temple pujari family has maintained this sacred fire and these daily rituals in an unbroken tradition of devotion. At dawn, when the temple bells ring across the Narmada, the sound carries across the water like the voice of the forest itself.
+Daily puja is performed three times — at dawn, at noon, and at dusk — as it has been performed for generations. The temple pujari family has maintained this sacred fire and these daily rituals in an unbroken tradition of devotion.
 
 [PAUSE]
 
-**Festivals and Sacred Gatherings**
+**Ram Navami**
 
-On Ram Navami — the birth anniversary of Lord Rama — this temple becomes a centre of extraordinary devotion. Special abhishek is performed for Sita Mata, Ramkatha recitations are held through the night, and bhajans fill the riverside air until morning. Devotees come from across Mandla, Dindori, and Balaghat districts.
+On Ram Navami — the birth anniversary of Lord Rama — this temple becomes a centre of extraordinary devotion. Special abhishek is performed for Sita Mata, Ramkatha recitations are held through the night, and bhajans fill the air until morning. Devotees come from across Mandla, Dindori, and Balaghat districts.
 
 [PAUSE]
 
-On Kartik Purnima — the full moon of the sacred month of Kartik, one of the most auspicious days in the Narmada pilgrimage calendar — the ghat below the temple becomes a place of massed prayer, as devotees light diyas on the river and the Narmada herself seems to carry their prayers downstream toward the sea.
+**The Kartik Purnima Mela**
+
+Each year, on the full moon of Kartik, this penance-ground — the renowned site of Sita Raptan — hosts a grand Madhai, a fair that continues without interruption for five days.
+
+[PAUSE]
+
+The dancing begins with Ahirai Deepawali, and continues night after night through the five days of the mela. On the day of Kartik Purnima itself, the celebration reaches its close with the immersion of the idol of Goddess Chandi, marking the end of the dance and of the mela.
 
 [PAUSE]
 
 **The Ghat**
 
-Step now, when you are ready, toward the stone steps that descend to the Narmada. This is the ghat of Sita Raptan — where pilgrims have performed their ablutions, offered flowers and prayers to the river, and taken the sacred Narmada water for rituals at home.
+Step now, when you are ready, toward the stone steps that descend to the Surpan. This is the ghat of Sita Raptan — where pilgrims have performed their ablutions, offered flowers and prayers to the river, and taken its sacred water for rituals at home.
 
 [PAUSE]
 
@@ -214,11 +202,7 @@ Stand at the edge of the ghat for a moment. Look at the river. Look at the fores
 
 [PAUSE]
 
-The river does not distinguish between then and now. It flows as it has always flowed — westward, against convention, by divine will.
-
-[PAUSE]
-
-Please proceed to Audio Three, where you will learn about the footprints of Bharat — who walked through this very forest searching for his beloved Rama.
+Please proceed to Audio Three, where you will learn about Maharshi Valmiki's hermitage, Sita Kutir, and the hoofprints of the sacred cow Kamdhenu — all preserved on this ground.
 
 [PAUSE]
 
@@ -236,31 +220,13 @@ This audio tour is an initiative of the District Administration, Mandla.
 
 [PAUSE]
 
-आप अब इस पवित्र स्थल के हृदय में प्रवेश कर रहे हैं — मंदिर परिसर और नदी घाट, जो अनगिनत पीढ़ियों से यहाँ भक्ति का केंद्र रहे हैं।
-
-[PAUSE]
-
-**नर्मदा की पवित्रता**
-
-मंदिर की बात करने से पहले, हमें उस नदी की बात करनी होगी जो आपके सामने बह रही है — नर्मदा।
-
-[PAUSE]
-
-नर्मदा भारत की किसी अन्य नदी जैसी नहीं है। यह एकमात्र नदी है जिसके बारे में स्कंद पुराण कहता है: "नर्मदा का दर्शन मात्र पवित्र करता है। गंगा में स्नान सात दिन में मुक्ति देता है। यमुना में तीन दिन में। लेकिन नर्मदा पहले दर्शन में ही मुक्ति दे देती है।" यह इस नदी की वह असाधारण शक्ति है जो गंगा से भी ऊपर मानी जाती है।
-
-[PAUSE]
-
-पुराण बताते हैं कि नर्मदा का जन्म स्वयं भगवान शिव के शरीर से हुआ — उनके तांडव नृत्य के पसीने से — और इसीलिए वह उनकी पुत्री है। अमरकंटक से अरब सागर तक 1,312 किलोमीटर की यात्रा में, पूरी नर्मदा पूजित है।
-
-[PAUSE]
-
-नर्मदा पर स्थित एक स्थल पहले से ही गहरी पवित्रता से आवृत्त होता है। लेकिन सीता रप्तन एक और परत जोड़ता है — सीता की उपस्थिति का वैष्णव पावित्र्य, रामायण की स्मृति, और यहाँ स्थित मंदिर की जीवंत भक्ति।
+आप अब इस पवित्र स्थल के हृदय में प्रवेश कर रहे हैं — वह मंदिर परिसर, जहाँ अनगिनत पीढ़ियों से भक्ति की धारा अनवरत बही है, और वह भूमि, जहाँ वर्ष में एक बार यह पूरी घाटी संगीत और नृत्य से जीवंत हो उठती है।
 
 [PAUSE]
 
 **सीता माता मंदिर**
 
-सीता रप्तन का सीता माता मंदिर इस पूरी नर्मदा घाटी के उन दुर्लभ मंदिरों में से है जहाँ देवी सीता प्रधान देवी हैं। यहाँ सीता माता स्वयं प्रमुख देवता हैं — वह वन-रानी जो इसी स्थान पर विश्राम करती थीं, जिनकी उपस्थिति ने इस भूमि को पवित्र किया।
+सीता रप्तन का सीता माता मंदिर इस क्षेत्र के उन दुर्लभ मंदिरों में से है जहाँ देवी सीता प्रधान देवी हैं। अधिकांश मंदिरों में सीता, राम के साथ विराजमान होती हैं। यहाँ सीता माता स्वयं प्रमुख देवता हैं — वह वन-रानी जो इसी स्थान पर विश्राम करती थीं, जिनकी उपस्थिति ने इस भूमि को पवित्र किया।
 
 [PAUSE]
 
@@ -272,27 +238,33 @@ This audio tour is an initiative of the District Administration, Mandla.
 
 [PAUSE]
 
-**उत्सव और पवित्र आयोजन**
+**राम नवमी**
 
-राम नवमी पर — भगवान राम के जन्म की वर्षगाँठ — इस मंदिर में असाधारण भक्ति का माहौल होता है। सीता माता का विशेष अभिषेक, रात भर रामकथा, और नदी के किनारे भजन होते हैं। मंडला, डिंडोरी और बालाघाट जिलों से भक्त आते हैं।
+राम नवमी पर — भगवान राम के जन्म की वर्षगाँठ — इस मंदिर में असाधारण भक्ति का माहौल होता है। सीता माता का विशेष अभिषेक, रात भर रामकथा, और भजन होते हैं। मंडला, डिंडोरी और बालाघाट जिलों से भक्त आते हैं।
 
 [PAUSE]
 
-कार्तिक पूर्णिमा पर — नर्मदा परिक्रमा के पवित्र कैलेंडर के सबसे शुभ दिनों में से एक — मंदिर के नीचे का घाट सामूहिक प्रार्थना का स्थल बन जाता है।
+**कार्तिक पूर्णिमा का मेला**
+
+प्रतिवर्ष कार्तिक पूर्णिमा के अवसर पर, इस तपोभूमि — सीता रप्तन के प्रसिद्ध स्थल पर — निरंतर पाँच दिनों तक भव्य मढ़ई (मेला) का आयोजन किया जाता है।
+
+[PAUSE]
+
+नृत्य का आरंभ अहिराई दीपावली से होता है, और मेले के इन पाँच दिनों में यह रात्रि-दर-रात्रि चलता रहता है। कार्तिक पूर्णिमा के दिन ही, चण्डी माता के विसर्जन के साथ यह उत्सव और नृत्य अपने समापन तक पहुँचता है।
 
 [PAUSE]
 
 **घाट**
 
-जब आप तैयार हों, तो नर्मदा तक उतरने वाली पत्थर की सीढ़ियों की ओर बढ़ें। यह सीता रप्तन का घाट है — जहाँ तीर्थयात्री अपना स्नान करते हैं, नदी को फूल और प्रार्थना अर्पित करते हैं।
+जब आप तैयार हों, तो सुरपन तक उतरने वाली पत्थर की सीढ़ियों की ओर बढ़ें। यह सीता रप्तन का घाट है — जहाँ तीर्थयात्री अपना स्नान करते हैं, नदी को फूल और प्रार्थना अर्पित करते हैं, और घर ले जाने के लिए इसका पवित्र जल भरते हैं।
 
 [PAUSE]
 
-एक पल के लिए घाट के किनारे खड़े रहें। नदी को देखें। दोनों तटों पर जंगल को देखें। इस स्थल की शांति को महसूस करें। यही वह दण्डकारण्य वन था जिसमें सीता चलती थीं।
+एक पल के लिए घाट के किनारे खड़े रहें। नदी को देखें। दोनों तटों पर जंगल को देखें। इस स्थल की शांति को महसूस करें। यही वह दण्डकारण्य वन था जिसमें सीता चलती थीं — वन्य, प्राचीन, अछूता।
 
 [PAUSE]
 
-कृपया ऑडियो तीन की ओर बढ़ें, जहाँ आप भरत के पदचिह्नों के बारे में जानेंगे — जो इसी वन में अपने प्रिय राम को खोजते हुए आए थे।
+कृपया ऑडियो तीन की ओर बढ़ें, जहाँ आप महर्षि वाल्मीकि की कुटी, सीता कुटीर, और यहीं संरक्षित कामधेनु गाय के खुरों के निशान के बारे में जानेंगे।
 
 [PAUSE]
 
@@ -303,69 +275,55 @@ This audio tour is an initiative of the District Administration, Mandla.
 ---
 
 # SITA RAPTAN — AUDIO 3
-## "Bharat's Footprints & Luv-Kush"
+## "Valmiki's Hermitage & Sita Kutir"
 
 ---
 
 ## 🔊 ENGLISH SCRIPT — Sita Raptan Audio 3
 
-*(Measured, devoted tone. The story of pure brotherly love.)*
+*(Measured, reverent, storytelling tone.)*
 
 ---
 
-You have now reached the most sacred physical feature of Sita Raptan — the rock impression preserved here that local tradition, across generations, identifies as the footprint of Bharat.
+You have now reached the heart of the ashram grounds of Sita Raptan — where the great sage Maharshi Valmiki once lived, and where Sita herself found shelter during her second exile.
 
 [PAUSE]
 
-Look at it carefully. Notice the depth of the impression, worn smooth by centuries of devotees pressing their palms to this stone seeking the blessing of one who walked here out of pure love.
+**Valmiki's Hermitage**
+
+As Sita wandered through this dense penance-forest, she came, quite by chance, upon the hermitage of Maharshi Valmiki. Seeing the hut before her, it occurred to her that someone must surely dwell here. She called out from outside — "Who is within this ashram?"
 
 [PAUSE]
 
-**Who was Bharat?**
-
-Bharat was the second of the four sons of King Dasharatha of Ayodhya — the younger brother of Lord Rama, born of Queen Kaikeyi. In the Valmiki Ramayana, Bharat is held up as the very embodiment of dharma and brotherly love.
+Hearing her voice, Maharshi Valmiki thought to himself: if it is a woman, I shall take her in as my daughter; if it is a man, I shall take him in as my son. When the sage opened the door of his hermitage, he found a woman standing outside. He welcomed her into his hut with great reverence, and Sita began to live there as though she were his own daughter.
 
 [PAUSE]
 
-When his mother Kaikeyi engineered Rama's exile through two boons, Bharat was absent from Ayodhya. He returned to find Rama gone and his father dead of grief. He was devastated. He refused to accept the throne obtained through his mother's scheming — and set out immediately to find Rama in the forest.
+In time, Valmiki came to learn her entire story — all that had brought her to this forest. From that day, the sage began to call her Van Devi — the Goddess of the Forest.
 
 [PAUSE]
 
-He walked into the Dandakaranya forest — not to bring Rama back by force, but to beg him to return and accept what was rightfully his. It is in the memory of that walk — of pure love, pure devotion, the refusal to accept an unrighteous throne — that these footprints are preserved.
+**Sita Kutir**
+
+Sita lived for a time within Maharshi Valmiki's own hermitage. After some time, she came to live in a hut of stone beneath an unknown tree — a hut that survives to this day, in its natural form, known as Sita Kutir.
 
 [PAUSE]
 
-**The Footprints of Bharat at Sita Raptan**
-
-The tradition at Sita Raptan holds that when Bharat came searching through the Dandakaranya, he came to this place on the Narmada — where Sita had rested, where the sacred ground had been touched by her presence. Finding the traces of the forest journey of his beloved brother and sister-in-law, Bharat stopped here and prayed.
+At the entrance of this hut, the footprints of the Mother are preserved in stone. Every devotee who comes here bows before them in reverence.
 
 [PAUSE]
 
-The rock impression you see is his footprint — the mark left by a man who walked into the wilderness not as a conqueror but as a devotee, not as a king but as a younger brother. He carried with him only love and the sandals of Rama, which he placed on the throne of Ayodhya to rule in his brother's name. In Hindu tradition, Bharat's love for Rama is considered one of the purest expressions of devotion that the epics record.
+**The Hoofprints of Kamdhenu**
+
+The hermitage kept the divine cow Kamdhenu, most sacred of all cattle in Hindu tradition. Near this very place, the hoofprints of Kamdhenu are still visible today, pressed directly into the stone — a living trace of the ashram that once stood here.
 
 [PAUSE]
 
-**What is a Sacred Footprint?**
-
-In Hindu tradition, the footprint — charanachinha — of a divine or deeply beloved figure is not merely a physical mark. It is a contact relic. It is evidence that a sacred presence walked here. It is a point of living connection between the devotee and the one commemorated.
+Stand here for a moment and take in what this ground has witnessed — a queen who arrived as a stranger and was received as a daughter, a hermitage that became her home, and a sacred cow whose footsteps are still written in stone.
 
 [PAUSE]
 
-Bharat's footprint carries his gifts — his extraordinary selflessness, his absolute devotion to dharma, the quality of love that places the beloved above oneself.
-
-[PAUSE]
-
-**The Complete Arc of the Ramayana**
-
-Stand here for a moment and understand what this site holds in full. Sita rested here during the first exile. Luv and Kush were born in this forest during the second exile. Bharat walked through this landscape searching for Rama. The Valmiki Ramayana was composed here. And devotees have come here for generations to touch this ground and feel the presence of all of them.
-
-[PAUSE]
-
-This is not one moment from the Ramayana. This is almost its entire arc — present in a single sacred place on the banks of the Narmada. That is why this site has been venerated across centuries. And that is why you are standing here today.
-
-[PAUSE]
-
-Please proceed to Audio Four — the temple, the ghat, and the living devotion that continues at this sacred site to this day.
+Please proceed to Audio Four, where you will learn of the birth of Luv and Kush — Sita's twin sons — born on this very ground.
 
 [PAUSE]
 
@@ -375,192 +333,371 @@ This audio tour is an initiative of the District Administration, Mandla.
 
 ## 🔊 हिन्दी स्क्रिप्ट — सीता रप्तन ऑडियो 3
 
-*(मापे हुए, भक्तिपूर्ण स्वर में पढ़ें।)*
+*(मापे हुए, श्रद्धापूर्ण, कथा-शैली में पढ़ें।)*
 
 ---
 
-आप अब सीता रप्तन की सबसे पवित्र भौतिक विशेषता तक पहुँच गए हैं — वह शिला छाप जिसे स्थानीय परंपरा, पीढ़ियों की स्मृति में, भरत के पदचिह्न के रूप में पहचानती है।
+आप अब सीता रप्तन के आश्रम-क्षेत्र के हृदय तक पहुँच गए हैं — जहाँ कभी महर्षि वाल्मीकि निवास करते थे, और जहाँ सीता जी को अपने दूसरे वनवास के दौरान शरण मिली थी।
 
 [PAUSE]
 
-इसे ध्यान से देखें। इस छाप की गहराई को देखें — सदियों के स्पर्श और प्रार्थना से चिकनी हुई, उन भक्तों की हथेलियों से जो शुद्ध प्रेम से यहाँ चलने वाले के आशीर्वाद की कामना से आते हैं।
+**बाल्मीकि कुटी**
+
+इस घनघोर तपोभूमि में विचरण करते-करते सीता जी अचानक महर्षि वाल्मीकि मुनि की कुटी की ओर आ पहुँचीं। कुटी को देखकर सीता जी के मन में विचार आया कि इस स्थान पर कोई न कोई अवश्य ही निवास करता होगा। उन्होंने बाहर से आवाज़ लगाई — "इस आश्रम में कौन है?"
 
 [PAUSE]
 
-**भरत कौन थे?**
-
-भरत अयोध्या के राजा दशरथ के चार पुत्रों में से दूसरे थे — रानी कैकेयी के पुत्र, भगवान राम के छोटे भाई। वाल्मीकि रामायण में भरत को धर्म और भ्रातृ-प्रेम का साक्षात अवतार माना गया है।
+आवाज़ सुनकर आश्रम के भीतर से महर्षि वाल्मीकि अपने मन में विचार करने लगे — यदि महिला होंगी तो उन्हें पुत्री समझकर आश्रम में रख लूँगा, और यदि पुरुष होगा तो उसे पुत्र समझकर रख लूँगा। जब महर्षि ने आश्रम का द्वार खोला, तो एक महिला बाहर खड़ी थीं। महर्षि ने बड़े आदर के साथ उन्हें कुटी में बिठाया, और सीता जी वहाँ महर्षि की पुत्री की भांति रहने लगीं।
 
 [PAUSE]
 
-जब उनकी माँ कैकेयी ने दो वरदानों के बल पर राम का वनवास कराया, तो भरत अयोध्या में नहीं थे। लौटने पर उन्हें पता चला कि राम वन में हैं और पिता शोक से दिवंगत हो गए। उन्होंने उस सिंहासन को स्वीकार करने से मना कर दिया जो उनकी माँ की चालाकी से मिला था — और तुरंत राम को खोजने वन की ओर निकल पड़े।
+धीरे-धीरे महर्षि को सीता से वन में आने की सारी जानकारी प्राप्त हो गई। उसी दिन से महर्षि उन्हें वनदेवी कहकर पुकारने लगे।
 
 [PAUSE]
 
-वे दण्डकारण्य वन में चले — उन्हें बलपूर्वक वापस लाने के लिए नहीं, बल्कि उनसे क्षमा माँगने और उन्हें उनका अधिकार लौटाने की विनती करने के लिए। यह उसी यात्रा की स्मृति है — शुद्ध प्रेम, शुद्ध भक्ति, अधर्म के सिंहासन को अस्वीकार करने की वह दृढ़ता — जो इन पदचिह्नों में संजोई गई है।
+**सीता कुटीर**
+
+सीता जी कुछ समय महर्षि वाल्मीकि की ही कुटी में निवास करती रहीं। कुछ समय पश्चात् वे एक अंजान वृक्ष के नीचे पाषाण शिला से बनी कुटी में रहने लगीं — वह कुटी आज भी अपने प्राकृतिक रूप में विद्यमान है, जो सीता कुटीर के नाम से जानी जाती है।
 
 [PAUSE]
 
-**सीता रप्तन पर भरत के पदचिह्न**
-
-सीता रप्तन की परंपरा यह है कि जब भरत दण्डकारण्य में राम को खोजते हुए आए, तो वे इस नर्मदा तट पर पहुँचे — जहाँ सीता विश्राम कर चुकी थीं, जहाँ उनकी उपस्थिति से भूमि पवित्र हो चुकी थी। भरत ने यहाँ रुककर प्रार्थना की।
+कुटी के द्वार पर माँ के पैरों के निशान आज भी बने हुए हैं। यहाँ आने वाला हर श्रद्धालु इन चरणों की वंदना करता है।
 
 [PAUSE]
 
-यहाँ दिखने वाली शिला छाप उन्हीं के पदचिह्न हैं — उस व्यक्ति के, जो वन में विजेता बनकर नहीं, बल्कि भक्त बनकर आए थे। राजा नहीं — छोटे भाई। जो अपने साथ केवल प्रेम और राम की खड़ाऊँ लेकर आए थे, जिसे वे अयोध्या के सिंहासन पर राम के प्रतिनिधि के रूप में स्थापित करेंगे।
+**कामधेनु के खुर**
+
+आश्रम में कामधेनु गाय थी — हिंदू परंपरा में सर्वाधिक पूजनीय गोमाता। उसी स्थान के पास आज भी कामधेनु गाय के खुरों के निशान पाषाण शिला पर प्रत्यक्ष रूप से दिखाई देते हैं — इस आश्रम की जीवंत स्मृति के रूप में।
 
 [PAUSE]
 
-**पवित्र पदचिह्न क्या है?**
-
-हिंदू परंपरा में किसी दिव्य या गहरे प्रिय व्यक्तित्व का पदचिह्न — चरणचिह्न — केवल एक भौतिक निशान नहीं होता। यह एक स्पर्श अवशेष है — साक्ष्य कि एक पवित्र उपस्थिति यहाँ चली।
+एक क्षण यहाँ रुककर सोचिए कि इस भूमि ने क्या-क्या देखा है — एक रानी जो अजनबी बनकर आई और पुत्री बनकर अपनाई गई, एक कुटी जो उनका घर बनी, और एक पवित्र गौ माता जिसके पदचिह्न आज भी पत्थर पर अंकित हैं।
 
 [PAUSE]
 
-भरत के पदचिह्न उनके गुणों को समेटे हैं — उनकी असाधारण निःस्वार्थता, धर्म के प्रति उनकी पूर्ण भक्ति, वह प्रेम जो प्रियजन को स्वयं से ऊपर रखता है।
-
-[PAUSE]
-
-**रामायण का सम्पूर्ण चाप**
-
-एक पल रुकें और समझें कि यह स्थल पूर्ण रूप से क्या समेटे है। सीता पहले वनवास में यहाँ विश्राम करती थीं। लव और कुश दूसरे वनवास में इस वन में जन्मे। भरत इस परिदृश्य में राम को खोजते हुए चले। वाल्मीकि रामायण यहाँ रची गई।
-
-[PAUSE]
-
-यह रामायण का एक क्षण नहीं है। यह उसका लगभग सम्पूर्ण चाप है — नर्मदा के तट पर एक पवित्र स्थान में उपस्थित। इसीलिए यह स्थल सदियों से पूजित है। और इसीलिए आप आज यहाँ खड़े हैं।
-
-[PAUSE]
-
-कृपया ऑडियो चार की ओर बढ़ें — मंदिर, घाट और इस पवित्र स्थल की जीवंत भक्ति।
+कृपया ऑडियो चार की ओर बढ़ें, जहाँ आप सीता जी के जुड़वाँ पुत्रों — लव और कुश — के जन्म के बारे में जानेंगे, जो इसी भूमि पर हुआ था।
 
 [PAUSE]
 
 यह ऑडियो गाइड जिला प्रशासन, मंडला की एक पहल है।
+
 ---
 
 ---
 
 # SITA RAPTAN — AUDIO 4
-## "Religious Significance & the Temple"
+## "The Birthplace of Luv & Kush"
 
 ---
 
 ## 🔊 ENGLISH SCRIPT — Sita Raptan Audio 4
 
-*(Warm, devotional tone — the living heart of the site.)*
+*(Tender, storytelling tone — the most intimate chapter of this site's story.)*
 
 ---
 
-You have now come to the final audio of the Sita Raptan tour — the living heart of this sacred site: the temple, the river ghat, and the devotion that has continued here without interruption across centuries.
+Welcome to one of the most tender and significant chapters of Sita Raptan's story — the birthplace of Luv and Kush, the twin sons of Sita.
 
 [PAUSE]
 
-**The Sanctity of the Narmada**
+**A Mother, Once Again Alone**
 
-Before we speak of the temple, we must speak of the river you can see from here — the Narmada. The Skanda Purana says that merely beholding the Narmada purifies the soul — a power attributed to no other river in India. The Narmada was born from the body of Lord Shiva, from the sweat of his cosmic Tandava dance, and is therefore his daughter. Along her entire length of 1,312 kilometres, from Amarkantak to the Arabian Sea, she is worshipped.
-
-[PAUSE]
-
-Sita Raptan adds to that sanctity the layered memory of everything you have heard in the previous three audios — Sita's rest, the birth of Luv and Kush, Bharat's footprint — all of it consecrated by the river that flows before you.
+Sita was expecting a child. She was soon to become a mother — and yet, because of lokapavad, the doubts and rumours voiced by the people of Ayodhya, Lord Rama was compelled to part from Sita once again.
 
 [PAUSE]
 
-**The Sita Mata Temple**
-
-The Sita Mata Temple at Sita Raptan is among the rare temples of the entire Narmada valley dedicated to Goddess Sita as the principal deity — not Rama-Sita together, but Sita Mata alone as the presiding divinity. This reflects the unique character of this site: it is Sita's ground, Sita's story, Sita's forest.
+Close to Sita Kutir lies the birthplace of Luv — the very ground where Sita gave birth to her first son. The marks left by a mother's knees and both her hands, pressed into the stone at the moment of birth, are visible on the rock even today. The trace of blood shed during that birth can still be seen upon the stone. At the heart of the dark rock, reddish traces remain, visible to this day.
 
 [PAUSE]
 
-The murti of Sita Mata is enshrined in an attitude of gentle repose — reflecting the tradition that this is the place where she rested. Flanking her are Hanuman Ji — the devoted servant of Lord Rama — and Lakshmana, the steadfast younger brother who never left her side during the fourteen years of exile.
+**How Kush Came to Be**
+
+Local tradition tells us that, in those ancient days, Goddess Sita once laid her infant son to sleep in a cradle tied beneath an unknown tree. Telling Maharshi Valmiki where she was going, she set out toward the Surpan River, also known as Supanganga.
 
 [PAUSE]
 
-Daily puja is performed three times — at dawn, at noon, and at dusk — as it has been performed for generations by the same pujari family who have maintained this sacred fire. At dawn, when the temple bells ring across the Narmada, the sound carries across the water like the voice of the forest itself.
+Reaching the river's edge, she saw a mother monkey bathing her own young one in the water. Watching this, a thought arose in Sita Mata's heart — that she too would bathe her son Luv in the river. So thinking, she hurried back toward the ashram. At that moment, the Maharshi was deep in meditation. Seeing him so absorbed, she quietly lifted Luv from the cradle without disturbing him, and carried the child away to bathe him in the river.
 
 [PAUSE]
 
-**Festivals and Sacred Gatherings**
-
-On Ram Navami — the birth anniversary of Lord Rama — this temple becomes a centre of extraordinary devotion. Special abhishek is performed for Sita Mata, Ramkatha recitations are held through the night, and bhajans fill the riverside air until morning. Devotees come from across Mandla, Dindori, and Balaghat districts.
+When the Maharshi rose from his meditation and found the cradle empty, he was struck with astonishment. Many fears crowded his mind — this Dandakaranya was home to wild beasts and demons of every kind. What answer could he give Goddess Sita? She would return to find the cradle empty, and grief and anguish would overtake her.
 
 [PAUSE]
 
-On Kartik Purnima — the full moon of the sacred month of Kartik — the ghat below the temple becomes a place of massed prayer, as devotees light diyas on the Narmada and the river carries their prayers westward toward the sea.
+Near the ashram grew stalks of kusha grass. Maharshi Valmiki fashioned a figure from the kusha grass, breathed life into it, and shaped it into an infant boy, laying him gently in the cradle.
 
 [PAUSE]
 
-**The Ghat**
-
-Step now toward the stone steps that descend to the Narmada — the ghat of Sita Raptan. This is where pilgrims have performed their ablutions, offered flowers and prayers to the river, and taken the sacred Narmada water home for rituals.
+When Sita Mata returned from the river, Luv cradled in her arms, and the Maharshi saw the child in her lap, he moved to take away the boy he had made from kusha grass. But she folded her hands and pleaded with the sage — "I shall raise both children as my own." Hearing her plea, the Maharshi agreed, and granted the kusha-born child the gift of life. Because he was formed from the kusha plant, the boy was named Kush.
 
 [PAUSE]
 
-Stand at the edge of the ghat. Look at the river. Look at the forest on both banks. Feel the stillness of this place. This is what the Dandakaranya forest looked like when Sita walked through it — when Bharat came searching — when Luv and Kush played on these banks. The river does not distinguish between then and now. It flows as it has always flowed — westward, against convention, by divine will.
+**The Learning and Pastimes of Luv and Kush**
+
+Luv and Kush were raised and educated in full by Maharshi Valmiki and Goddess Sita together. The Maharshi taught them the study of all the scriptures, instructed them in the shastras, and imparted to them, again and again, the knowledge of the Ramkatha — the story of Rama itself. As they grew into young men, Luv and Kush became masters of every art and every discipline. The wondrous knowledge of the scriptures had become entirely their own.
 
 [PAUSE]
 
-Thank you for completing the Sita Raptan audio tour. Jai Siya Ram. Jai Narmada Maiya. This audio tour is an initiative of the District Administration, Mandla.
+Please proceed to Audio Five, where you will learn of the Ashwamedha Yagya — and how Luv and Kush, still boys of this forest, once stood their ground against the very army of their father, Lord Rama.
+
+[PAUSE]
+
+This audio tour is an initiative of the District Administration, Mandla.
 
 ---
 
 ## 🔊 हिन्दी स्क्रिप्ट — सीता रप्तन ऑडियो 4
 
-*(गर्म, भक्तिमय स्वर में पढ़ें — स्थल का जीवंत हृदय।)*
+*(कोमल, कथा-शैली में पढ़ें — इस स्थल की सबसे आत्मीय कड़ी।)*
 
 ---
 
-आप अब सीता रप्तन टूर के अंतिम ऑडियो तक पहुँच गए हैं — इस पवित्र स्थल का जीवंत हृदय: मंदिर, नदी घाट, और वह भक्ति जो यहाँ बिना किसी व्यवधान के सदियों से जारी है।
+सीता रप्तन की कथा के सबसे कोमल और महत्वपूर्ण अध्याय में आपका स्वागत है — लव और कुश, सीता जी के जुड़वाँ पुत्रों का जन्मस्थान।
 
 [PAUSE]
 
-**नर्मदा की पवित्रता**
+**पुनः अकेली एक माँ**
 
-मंदिर की बात करने से पहले, हमें उस नदी की बात करनी होगी जो यहाँ से दिखती है — नर्मदा। स्कंद पुराण कहता है कि नर्मदा का दर्शन मात्र आत्मा को शुद्ध कर देता है — यह शक्ति भारत की किसी अन्य नदी को नहीं दी गई। नर्मदा भगवान शिव के तांडव नृत्य से जन्मी उनकी पुत्री हैं। अमरकंटक से अरब सागर तक 1,312 किलोमीटर की यात्रा में, पूरी नर्मदा पूजित है।
-
-[PAUSE]
-
-सीता रप्तन उस पवित्रता में पिछले तीन ऑडियो में सुनी गई हर बात की स्मृति जोड़ता है — सीता का विश्राम, लव-कुश का जन्म, भरत के पदचिह्न — सब इसी नदी के किनारे पवित्र हैं।
+सीता जी गर्भवती थीं। वे माँ बनने वाली थीं — किन्तु लोकापवाद के कारण श्री राम को पुनः सीता जी का परित्याग करना पड़ा।
 
 [PAUSE]
 
-**सीता माता मंदिर**
-
-सीता रप्तन का सीता माता मंदिर पूरी नर्मदा घाटी के उन दुर्लभ मंदिरों में से है जहाँ देवी सीता — राम-सीता एकसाथ नहीं, बल्कि सीता माता अकेले — प्रधान देवी हैं। यह इस स्थल के अद्वितीय चरित्र को दर्शाता है: यह सीता की भूमि है, सीता की कहानी है, सीता का वन है।
+सीता कुटीर के समीप ही लव का जन्मस्थान है — वही भूमि जहाँ सीता जी ने अपने पहले पुत्र को जन्म दिया। प्रसव के समय माँ के घुटनों एवं दोनों हाथों के निशान आज भी पाषाण शिला पर दिखाई देते हैं। प्रसव के समय निकली रक्त की धारा आज भी इस शिला पर दिखाई देती है। काली चट्टान के मध्य लालिमा दर्शाने वाले अवशेष आज भी यहाँ दिखाई देते हैं।
 
 [PAUSE]
 
-सीता माता की मूर्ति कोमल विश्राम की मुद्रा में स्थापित है। उनके साथ हनुमान जी हैं — भगवान राम के समर्पित सेवक — और लक्ष्मण जी, वह अटल अनुज जो चौदह वर्षों के पूरे वनवास में कभी उनका साथ नहीं छोड़ा।
+**कुश का जन्म कैसे हुआ**
+
+जनश्रुतियों के अनुसार, प्राचीन समय में देवी सीता अपने पुत्र को एक अंजान वृक्ष में बँधे हुए झूले में सुलाकर, महर्षि वाल्मीकि को बतलाकर, सुरपन नदी — जिसे सुपणगंगा भी कहा जाता है — की ओर चली गईं।
 
 [PAUSE]
 
-प्रतिदिन तीन बार पूजा होती है — प्रातः, मध्याह्न और संध्या। जब प्रातः मंदिर की घंटियाँ नर्मदा के पार बजती हैं, तो उनकी आवाज़ पानी के ऊपर से वन की आवाज़ की तरह आती है।
+नदी के समीप पहुँचकर उन्होंने देखा कि एक बंदरिया अपने बच्चे को नदी में स्नान करा रही है। यह दृश्य देखकर सीता माता के मन में विचार आया कि वे भी अपने पुत्र लव को नदी में स्नान कराएँगी। ऐसा सोचकर वे तुरंत आश्रम की ओर लौट चलीं। उस समय महर्षि ध्यान में लीन थे। उन्हें ध्यानमग्न देखकर उन्होंने चुपचाप लव को झूले से उठाया और उसे लेकर नदी में स्नान कराने चली गईं।
 
 [PAUSE]
 
-**उत्सव और पवित्र आयोजन**
-
-राम नवमी पर — भगवान राम की जन्म वर्षगाँठ — इस मंदिर में असाधारण भक्ति का माहौल होता है। सीता माता का विशेष अभिषेक, रात भर रामकथा, और नदी के किनारे भजन। मंडला, डिंडोरी और बालाघाट जिलों से भक्त आते हैं।
+जब महर्षि ध्यान से उठे और झूले में लव को न पाया, तो वे आश्चर्यचकित रह गए। उनके मन में अनेक आशंकाएँ उठने लगीं — इस दण्डकारण्य में तरह-तरह के जंगली जानवरों और राक्षसों का निवास है। वे देवी सीता को क्या उत्तर देंगे? वे झूले में लव को न पाकर व्याकुल और दुखी हो जाएँगी।
 
 [PAUSE]
 
-कार्तिक पूर्णिमा पर — पवित्र कार्तिक माह की पूर्णिमा — मंदिर के नीचे का घाट सामूहिक प्रार्थना का स्थल बन जाता है, जहाँ भक्त नर्मदा पर दीप जलाते हैं।
+आश्रम के पास कुश के पौधे लगे हुए थे। महर्षि वाल्मीकि ने कुश की घास से एक पुतला बनाया, उसमें जीवन का संचार किया, और उसे एक शिशु का रूप देकर झूले में लिटा दिया।
 
 [PAUSE]
 
-**घाट**
-
-अब नर्मदा की ओर उतरने वाली पत्थर की सीढ़ियों की ओर बढ़ें — सीता रप्तन का घाट। यहाँ तीर्थयात्री स्नान करते हैं, नदी को फूल और प्रार्थना अर्पित करते हैं।
+जब सीता माता नदी से स्नान कराकर लव को गोद में लिए हुए लौटीं, तो महर्षि ने उनकी गोद में देखा और कुश से बने उस बालक को हटाना चाहा। किन्तु उन्होंने हाथ जोड़कर महर्षि से प्रार्थना की — "मैं दोनों बालकों को अपने पुत्रों के समान पालूँगी।" महर्षि ने उनकी प्रार्थना स्वीकार कर उस बालक को जीवनदान दे दिया। कुश की घास से बनने के कारण उस बालक का नाम कुश रखा गया।
 
 [PAUSE]
 
-घाट के किनारे खड़े रहें। नदी को देखें। दोनों तटों पर जंगल को देखें। यही वह दण्डकारण्य वन था जिसमें सीता चलती थीं — जिसमें भरत खोजते हुए आए — जिसमें लव और कुश इन्हीं तटों पर बड़े हुए। नदी तब और अब में भेद नहीं करती। वह वैसे ही बहती है — पश्चिम की ओर, दैवीय संकल्प से।
+**लव-कुश की शिक्षा एवं मनोविनोद**
+
+लव-कुश को महर्षि वाल्मीकि एवं देवी सीता द्वारा समस्त शिक्षा प्रदान की गई। महर्षि ने उन्हें समस्त शास्त्रों का अध्ययन कराया, शास्त्रों की शिक्षा दी, और बार-बार उन्हें रामकथा — स्वयं राम की कथा — का ज्ञान दिया। युवावस्था तक पहुँचते-पहुँचते लव-कुश समस्त विद्याओं और कलाओं में पारंगत हो गए। शास्त्रों का अद्भुत ज्ञान अब पूर्णतः उनका अपना बन चुका था।
 
 [PAUSE]
 
-सीता रप्तन ऑडियो टूर पूरा करने के लिए धन्यवाद। जय सिया राम। जय नर्मदा मैया। यह ऑडियो गाइड जिला प्रशासन, मंडला की एक पहल है।
+कृपया ऑडियो पाँच की ओर बढ़ें, जहाँ आप अश्वमेध यज्ञ के बारे में जानेंगे — और कैसे इसी वन के दो बालकों, लव-कुश ने, अपने ही पिता श्री राम की सेना के समक्ष डटकर खड़े होने का साहस दिखाया।
+
+[PAUSE]
+
+यह ऑडियो गाइड जिला प्रशासन, मंडला की एक पहल है।
+
 ---
 
 ---
+
+# SITA RAPTAN — AUDIO 5
+## "The Ashwamedha Yagya"
+
+---
+
+## 🔊 ENGLISH SCRIPT — Sita Raptan Audio 5
+
+*(Energetic, narrative, building to the drama of the battle.)*
+
+---
+
+After the victory at Lanka, Lord Rama returned to Ayodhya with Lakshmana, Sita, and all his companions. Sages Vishwamitra and Vashishtha performed his coronation, and Rama was crowned as Chakravarti Samrat — the sovereign emperor of the realm. As was fitting for such an emperor, he began the Ashwamedha Yagya, the great horse sacrifice.
+
+[PAUSE]
+
+As prescribed by tradition, after the yagya began, Rama placed the horse and the army protecting it under the charge of his brother Shatrughna. The horse and the army set out beyond Ayodhya. The Ashwamedha horse crossed forests and mountains, and journeyed deep into the Dandakaranya, until it reached the bank of the Narmada — at a place where the village of Madhupuri stands today.
+
+[PAUSE]
+
+**The Horse is Captured**
+
+As the horse went down to drink from the Narmada, and having drunk, crossed to the far bank and continued on, Luv and Kush happened to be nearby, wandering the forest at play. They saw the magnificent horse, and read the words written on the cloth hung about its neck — that this was the horse of the Ashwamedha Yagya, and any warrior who dared capture it would have to face the army of Lord Rama in battle.
+
+[PAUSE]
+
+Luv and Kush did not let the horse go. There, on the bank of the Narmada, a battle broke out between Rama's army and the two boys — and Rama's forces were driven back.
+
+[PAUSE]
+
+Shatrughna himself was struck with wonder at the valour of the two boys. Rather than continue the fight, he sent word to Rama that he himself should come — "I cannot raise arms against these boys." Hanuman Ji, who was also with the army, grew suspicious that these two boys carried some extraordinary secret within them. He approached the horse and asked Luv and Kush to release it. The two brothers refused — and instead, bound Hanuman Ji and brought him back to their own ashram.
+
+[PAUSE]
+
+Because of this episode of the Ashwamedha horse, the place came to be known as Ghodaghat — the Horse Ghat. To this day, every year, the Ghodaghat mela is held on the bank of the Narmada in memory of this event.
+
+[PAUSE]
+
+**Rama Arrives**
+
+When his soldiers brought word of all that had happened, King Rama himself came to the spot. Finding his brother and his army overpowered, he tried to reason with the two boys — that this was no ordinary horse, but the horse of the Ashwamedha Yagya, and that another horse would gladly be given to them in its place, if only they would let this one go. But Luv and Kush would not yield, and left Rama with no choice but to take up arms against them.
+
+[PAUSE]
+
+When Maharshi Valmiki learned of all that was unfolding, he himself came to the boys and calmed them, bringing the battle to a halt. He revealed to Rama that these were his own sons, born of Sita. Sita Mata was sent for, and the battle was ended.
+
+[PAUSE]
+
+The marks left by the arrows Lakshmana loosed in that brief battle against Luv and Kush are still etched into the stone here today, visible to anyone who looks.
+
+[PAUSE]
+
+Please proceed to Audio Six, the final chapter of this tour — the resting place of Goddess Sita, where her story on this earth comes to its close.
+
+[PAUSE]
+
+This audio tour is an initiative of the District Administration, Mandla.
+
+---
+
+## 🔊 हिन्दी स्क्रिप्ट — सीता रप्तन ऑडियो 5
+
+*(ओजस्वी, कथात्मक स्वर में पढ़ें — युद्ध के नाट्य की ओर बढ़ते हुए।)*
+
+---
+
+लंका विजय के पश्चात् श्री राम, लक्ष्मण, सीता और समस्त सेवकों के साथ अयोध्या लौटे। विश्वामित्र और वशिष्ठ मुनि ने उनका राज्याभिषेक किया, और श्री राम चक्रवर्ती सम्राट के रूप में राजसिंहासन पर विराजमान हुए। एक चक्रवर्ती सम्राट के अनुरूप, उन्होंने अश्वमेध यज्ञ प्रारंभ किया।
+
+[PAUSE]
+
+परंपरा के अनुसार, यज्ञ प्रारंभ होने के पश्चात् श्री राम ने अश्व और उसकी रक्षा में चलने वाली सेना का दायित्व अपने भाई शत्रुघ्न को सौंपा। अश्व और सेना अयोध्या के बाहर निकल पड़े। अश्वमेध का वह अश्व वनों और पर्वतों को पार करता हुआ दण्डकारण्य में गहराई तक बढ़ता गया, यहाँ तक कि नर्मदा के तट पर जा पहुँचा — उस स्थान पर, जहाँ आज मधुपुरी ग्राम बसा है।
+
+[PAUSE]
+
+**अश्व का पकड़ा जाना**
+
+ज्यों ही घोड़ा नर्मदा में पानी पीने उतरा, और पानी पीकर आगे की ओर पार कर बढ़ा, निकट ही लव-कुश वन में विचरण कर रहे थे। उन्होंने उस सुंदर घोड़े को देखा, और उसके गले में लटकते कपड़े पर लिखा पढ़ा — कि यह अश्वमेध यज्ञ का अश्व है, और जो भी वीर इसे पकड़ेगा, उसे श्री राम की सेना से युद्ध करना होगा।
+
+[PAUSE]
+
+लव-कुश ने घोड़ा नहीं छोड़ा। वहीं, नर्मदा के तट पर, राम की सेना और दोनों बालकों के मध्य युद्ध छिड़ गया — और राम की सेना को पीछे हटना पड़ा।
+
+[PAUSE]
+
+शत्रुघ्न स्वयं दोनों बालकों की वीरता देखकर चकित रह गए। युद्ध जारी रखने के बजाय, उन्होंने श्री राम को स्वयं आने का संदेश भेजा — "मैं इन बालकों के विरुद्ध शस्त्र नहीं उठा सकता।" सेना में उपस्थित हनुमान जी को भी संदेह हुआ कि इन दोनों बालकों में कोई असाधारण रहस्य अवश्य छिपा है। वे अश्व के पास गए और लव-कुश से उसे छोड़ देने को कहा। दोनों भाइयों ने अश्व नहीं दिया — बल्कि उल्टे हनुमान जी को बाँधकर अपने आश्रम ले आए।
+
+[PAUSE]
+
+अश्वमेध के इस अश्व-प्रसंग के कारण ही इस स्थान को घोड़ाघाट कहा जाने लगा। आज भी प्रतिवर्ष इस घटना की स्मृति में नर्मदा तट पर घोड़ाघाट का मेला भरता है।
+
+[PAUSE]
+
+**राम का आगमन**
+
+जब सैनिकों ने राजा राम को सारी घटना की सूचना दी, तो वे स्वयं उस स्थान पर पहुँचे। अपने भाई और सेना को पराजित देखकर उन्होंने दोनों बालकों को समझाने का प्रयास किया — कि यह कोई साधारण घोड़ा नहीं, अश्वमेध यज्ञ का अश्व है, और यदि वे इसे छोड़ दें तो उन्हें दूसरा घोड़ा दे दिया जाएगा। परंतु लव-कुश टस से मस न हुए, और राम को उनके विरुद्ध शस्त्र उठाने के लिए विवश होना पड़ा।
+
+[PAUSE]
+
+जब महर्षि वाल्मीकि को यह सब ज्ञात हुआ, तो वे स्वयं वहाँ आए, बालकों को समझाया, और युद्ध को रोक दिया। उन्होंने श्री राम को बताया कि ये दोनों बालक उन्हीं के और सीता के पुत्र हैं। सीता माता को बुलाया गया, और युद्ध वहीं समाप्त हो गया।
+
+[PAUSE]
+
+लव-कुश के विरुद्ध उस संक्षिप्त युद्ध में लक्ष्मण जी द्वारा चलाए गए बाणों के चिह्न आज भी यहाँ पाषाण शिला पर अंकित हैं, जो हर किसी को स्पष्ट दिखाई देते हैं।
+
+[PAUSE]
+
+कृपया ऑडियो छह की ओर बढ़ें — इस यात्रा का अंतिम अध्याय — माँ सीता का विश्राम स्थल, जहाँ इस धरा पर उनकी कथा अपने अंतिम विराम तक पहुँचती है।
+
+[PAUSE]
+
+यह ऑडियो गाइड जिला प्रशासन, मंडला की एक पहल है।
+
+---
+
+---
+
+# SITA RAPTAN — AUDIO 6
+## "The Resting Place of Goddess Sita"
+
+---
+
+## 🔊 ENGLISH SCRIPT — Sita Raptan Audio 6
+
+*(Gentle, solemn, closing tone — the tour's final chapter.)*
+
+---
+
+You have now reached the final chapter of the Sita Raptan story — the place where Goddess Sita's journey upon this earth came to its close.
+
+[PAUSE]
+
+**How the Land Remembers Her**
+
+Sita would come to this river every day to draw water. One day, carrying her water-pot, she slipped upon this very rock and fell. Even today, this stretch of rock retains a natural, slippery quality. Luv and Kush would play here, sliding upon this stone, and to this day the children of the village play the very same sliding game upon it. Villagers and visitors alike still come here to slide upon the rock and delight in it, just as they always have.
+
+[PAUSE]
+
+It is said that this place was, at one time, so well known for exactly this — for the slipping, the raptan — that the site itself came to carry the name Sita Raptan. And because the village that grew up beside this place — beside its bank, its "bagal" — the settlement itself came, in time, to be known as Bagli.
+
+[PAUSE]
+
+In every season, and especially during the days of the Madhai mela, this beautiful spot remains a place that draws visitors from far and near.
+
+[PAUSE]
+
+**Where the Earth Received Her**
+
+It was beneath this same unknown tree that Mother Sita, after her trial by fire, sat to be received back into the lap of the earth. At that moment, the rock split open — and that split remains visible here to this day, exactly as it was. As the stone gave way, Mother Sita returned into the earth's embrace, and her journey among us came to its close.
+
+[PAUSE]
+
+Stand here for a moment, at the very place where this story began and ended — where a queen once rested, where her sons were born and raised, where a great yagya's horse was once seized by two fearless boys, and where, at last, the earth itself opened to receive her home.
+
+[PAUSE]
+
+Thank you for completing the Sita Raptan audio tour. Jai Siya Ram. This audio tour is an initiative of the District Administration, Mandla.
+
+---
+
+## 🔊 हिन्दी स्क्रिप्ट — सीता रप्तन ऑडियो 6
+
+*(कोमल, गंभीर, समापन स्वर में पढ़ें — यात्रा का अंतिम अध्याय।)*
+
+---
+
+आप अब सीता रप्तन की कथा के अंतिम अध्याय तक पहुँच गए हैं — वह स्थान, जहाँ इस धरा पर देवी सीता की यात्रा अपने विराम तक पहुँची।
+
+[PAUSE]
+
+**यह भूमि उन्हें कैसे स्मरण रखती है**
+
+सीता जी प्रतिदिन इसी नदी से जल लाने आती थीं। एक दिन जल की मटकी लिए हुए वे इसी चट्टान पर फिसलकर गिर गईं। आज भी इस चट्टान के इस भाग में स्वाभाविक रूप से एक विशेष फिसलन बनी हुई है। लव-कुश यहाँ फिसल-फिसलकर खेला करते थे, और आज भी गाँव के बच्चे इसी चट्टान पर वही फिसलने का खेल खेलते हैं। ग्रामवासी और यहाँ आने वाले पर्यटक भी आज भी यहाँ आकर इस पर फिसलते हैं और आनंद लेते हैं।
+
+[PAUSE]
+
+कहा जाता है कि यह स्थान किसी समय ठीक इसी फिसलन — इसी "रपटन" — के लिए इतना प्रसिद्ध हो गया कि इस स्थल का नाम ही सीता रप्तन पड़ गया। और चूँकि गाँव इसी स्थान के बगल में, इसके किनारे बसा, इसीलिए समय के साथ इस बस्ती का नाम बगली पड़ गया।
+
+[PAUSE]
+
+हर मौसम में, और विशेषकर मढ़ई मेले के दिनों में, यह रमणीक स्थान दूर-दूर से आने वाले पर्यटकों को अपनी ओर आकर्षित करता रहता है।
+
+[PAUSE]
+
+**जहाँ धरती ने उन्हें अपनाया**
+
+इसी अंजान वृक्ष के नीचे, अग्नि परीक्षा के पश्चात्, माँ सीता पृथ्वी की गोद में समाने के लिए बैठी थीं। उसी क्षण पाषाण फट गया — और वह दरार आज भी यहाँ ठीक वैसे ही विद्यमान है। पाषाण के फटते ही माँ सीता पृथ्वी की गोद में समा गईं, और इस धरा पर उनकी यात्रा अपने विराम को प्राप्त हुई।
+
+[PAUSE]
+
+एक क्षण यहाँ ठहरकर सोचिए — यहीं इस कथा का आरंभ भी हुआ और अंत भी। यहीं एक रानी ने विश्राम किया, यहीं उनके पुत्रों का जन्म और पालन हुआ, यहीं एक महायज्ञ के अश्व को दो निर्भीक बालकों ने रोक लिया, और अंततः यहीं धरती ने स्वयं खुलकर उन्हें अपनी गोद में समा लिया।
+
+[PAUSE]
+
+सीता रप्तन ऑडियो टूर पूरा करने के लिए धन्यवाद। जय सिया राम। यह ऑडियो गाइड जिला प्रशासन, मंडला की एक पहल है।
+
 
 # AUDIO — AJGAR DADAR
 ## Audio 1: The Site, Its History & Development

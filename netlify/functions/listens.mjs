@@ -3,7 +3,7 @@ import { getStore } from "@netlify/blobs";
 // Station counts per site — keep in sync with SITE_META in guide-shared.js
 const SITE_STATIONS = {
   ramnagar: 7,
-  sita: 4,
+  sita: 6,
   ajgar: 3,
   mahishmati: 5,
 };
